@@ -87,6 +87,14 @@ node tools/shots.mjs http://localhost:3210 390 844   # 모바일 스크린샷 �
 
 개발 빌드에서는 `window.__bt.dispatch(cmd)`로 UI와 같은 커맨드를 주입할 수 있다(E2E용). 프로덕션에서는 `Dev*` 커맨드가 차단된다.
 
+## 계정 · 관리자 콘솔 · DB
+
+- 비회원은 바로 플레이(익명 쿠키 ID로 집계). 회원가입은 아이디/비밀번호/비밀번호 확인.
+- `/admin`: 관리자만 접근. 가입자·비회원 수, 전환, 7일 활성, 누적 경기, 우승, 14일 유입 차트, 플레이어별 기록, 최근 활동.
+- 저장소: `POSTGRES_URL`이 있으면 Supabase Postgres(`lib/server/store.ts`), 없으면 메모리(로컬·E2E용 — 운영 DB 오염 방지).
+- 스키마: `supabase/migrations/*.sql` → `node --env-file=.env.supabase.local tools/db-migrate.mjs`. 모든 테이블 RLS 활성·정책 없음 → 공개 anon 키로 접근 불가, 서버에서만 읽고 씀.
+- 필요한 환경변수(Vercel): Supabase 연동이 주입하는 `POSTGRES_URL` 등 + `ADMIN_ID`, `ADMIN_PASSWORD_HASH`(scrypt, `lib/server/auth.ts`의 `hashPassword` 형식), `SESSION_SECRET`. 비밀번호 평문은 어디에도 저장하지 않는다.
+
 ## 배포
 
 정적 프리렌더 페이지 1개 + manifest. 서버 API 없음. Vercel에 그대로 배포 가능(`next build`).
