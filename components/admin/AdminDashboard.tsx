@@ -2,11 +2,11 @@
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import type { PlayerRow } from "@/lib/server/players";
+import type { PlayerRow } from "@/lib/server/store";
 
 interface Daily { date: string; newGuests: number; newMembers: number; matches: number; seasons: number; victories: number }
-interface Ev { type: string; key: string; at: number; [k: string]: unknown }
-interface Data { members: number; guests: number; daily: Daily[]; events: Ev[]; memberRows: PlayerRow[]; guestRows: PlayerRow[] }
+interface Ev { type: string; key: string; at: number; data: Record<string, unknown> }
+interface Data { members: number; guests: number; converted: number; active7: number; daily: Daily[]; events: Ev[]; memberRows: PlayerRow[]; guestRows: PlayerRow[] }
 
 // validated (dark surface #0d1424): adjacent CVD ΔE 29.3, all checks pass
 const C_MEMBER = "#3e8bff";
@@ -141,10 +141,11 @@ export function AdminDashboard({ data, adminId, warnings, now }: { data: Data; a
   const [tab, setTab] = useState<"member" | "guest">("member");
   const all = [...data.memberRows, ...data.guestRows];
   const today = data.daily[data.daily.length - 1];
-  const converted = data.guestRows.filter((g) => g.convertedTo).length;
+  const converted = data.converted;
   const totalMatches = all.reduce((a, r) => a + r.matches, 0);
   const victories = all.reduce((a, r) => a + r.victories, 0);
-  const active7 = all.filter((r) => r.lastSeen > now - 7 * 86400_000).length;
+  const active7 = data.active7;
+  void now;
   const logout = async () => { await fetch("/api/auth/logout", { method: "POST" }); router.refresh(); };
   return (
     <main className="mx-auto max-w-[1100px] px-4 pb-16 pt-6" data-testid="admin-dashboard">
@@ -170,7 +171,7 @@ export function AdminDashboard({ data, adminId, warnings, now }: { data: Data; a
         <Tile label="누적 경기" value={totalMatches} sub={`오늘 ${today?.matches ?? 0}`} />
         <Tile label="시즌 우승" value={victories} />
       </section>
-      <p className="mt-2 text-[11.5px] text-dim">비회원 목록·전환율·활성 수치는 최근 200명 기준입니다. 비회원은 브라우저 쿠키 단위로 집계됩니다.</p>
+      <p className="mt-2 text-[11.5px] text-dim">표는 최근 200명까지 표시합니다. 비회원은 브라우저 쿠키 단위로 집계됩니다.</p>
 
       <section className="mt-6"><DailyChart daily={data.daily} /></section>
 
@@ -193,7 +194,7 @@ export function AdminDashboard({ data, adminId, warnings, now }: { data: Data; a
             <li key={i} className="flex gap-3 py-2">
               <span className="num w-24 shrink-0 text-muted">{fmt(e.at)}</span>
               <span className="w-24 shrink-0">{EVENT_KO[e.type] ?? e.type}</span>
-              <span className="truncate text-muted">{e.key.startsWith("m:") ? e.key.slice(2) : `비회원 ${e.key.slice(2, 10)}`}{e.type === "season_end" ? ` · ${e.victory ? "우승" : `도달 ${reach(Number(e.reach))}`}` : ""}</span>
+              <span className="truncate text-muted">{e.key.startsWith("m:") ? e.key.slice(2) : `비회원 ${e.key.slice(2, 10)}`}{e.type === "season_end" ? ` · ${e.data.victory ? "우승" : `도달 ${reach(Number(e.data.reach))}`}` : ""}</span>
             </li>
           ))}
         </ul>

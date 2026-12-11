@@ -4,10 +4,10 @@ import { touchGuest } from "@/lib/server/players";
 
 /** Called once per app load: issues the anonymous guest id and reports the logged-in account. */
 export async function POST() {
-  const [pid, isNew] = await ensurePid();
+  const [pid] = await ensurePid();
   const s = await getSession();
   try {
-    if (!s) await touchGuest(pid, isNew);
+    if (!s) await touchGuest(pid);
   } catch {
     /* storage hiccup must never block play */
   }
