@@ -1,0 +1,34 @@
+[
+  { "id": "slugger", "nameKo": "거포", "kind": "batter", "summary": "장타 · 홈런 확률 증가", "tiers": [
+    { "count": 2, "label": "파워 +4%", "effects": [ { "kind": "stat", "who": "members", "stat": "power", "pct": 4 } ] },
+    { "count": 4, "label": "파워 +8%, 홈런 +8%", "effects": [ { "kind": "stat", "who": "members", "stat": "power", "pct": 8 }, { "kind": "outcome", "who": "members", "outcome": "HR", "pct": 8 } ] },
+    { "count": 6, "label": "파워 +12%, 홈런 +15%", "effects": [ { "kind": "stat", "who": "members", "stat": "power", "pct": 12 }, { "kind": "outcome", "who": "members", "outcome": "HR", "pct": 15 } ] } ] },
+  { "id": "contactHitter", "nameKo": "교타자", "kind": "batter", "summary": "컨택 · 안타 확률 증가", "tiers": [
+    { "count": 2, "label": "컨택 +4%", "effects": [ { "kind": "stat", "who": "members", "stat": "contact", "pct": 4 } ] },
+    { "count": 4, "label": "컨택 +8%, 단타 +6%", "effects": [ { "kind": "stat", "who": "members", "stat": "contact", "pct": 8 }, { "kind": "outcome", "who": "members", "outcome": "1B", "pct": 6 } ] },
+    { "count": 6, "label": "컨택 +12%, 단타 +10%", "effects": [ { "kind": "stat", "who": "members", "stat": "contact", "pct": 12 }, { "kind": "outcome", "who": "members", "outcome": "1B", "pct": 10 } ] } ] },
+  { "id": "eye", "nameKo": "선구안", "kind": "batter", "summary": "볼넷 확률 증가", "tiers": [
+    { "count": 2, "label": "선구안 +6%", "effects": [ { "kind": "stat", "who": "members", "stat": "eye", "pct": 6 } ] },
+    { "count": 4, "label": "선구안 +12%, 볼넷 +12%", "effects": [ { "kind": "stat", "who": "members", "stat": "eye", "pct": 12 }, { "kind": "outcome", "who": "members", "outcome": "BB", "pct": 12 } ] } ] },
+  { "id": "speedster", "nameKo": "대도", "kind": "batter", "summary": "주루 · 도루 능력 증가", "tiers": [
+    { "count": 2, "label": "주루 +8%, 도루 +10%", "effects": [ { "kind": "stat", "who": "members", "stat": "speed", "pct": 8 }, { "kind": "steal", "pct": 10 } ] },
+    { "count": 4, "label": "주루 +14%, 도루 +20%, 추가 진루 +10%", "effects": [ { "kind": "stat", "who": "members", "stat": "speed", "pct": 14 }, { "kind": "steal", "pct": 20 }, { "kind": "advance", "pct": 10 } ] } ] },
+  { "id": "glove", "nameKo": "수비장인", "kind": "batter", "summary": "팀 수비 성공률 증가", "tiers": [
+    { "count": 2, "label": "팀 수비력 +3%", "effects": [ { "kind": "defense", "pct": 3 } ] },
+    { "count": 4, "label": "팀 수비력 +6%", "effects": [ { "kind": "defense", "pct": 6 } ] },
+    { "count": 6, "label": "팀 수비력 +10%", "effects": [ { "kind": "defense", "pct": 10 } ] } ] },
+  { "id": "clutch", "nameKo": "해결사", "kind": "batter", "summary": "득점권 타격 능력 증가", "tiers": [
+    { "count": 2, "label": "득점권 안타 +6%", "effects": [ { "kind": "outcome", "who": "members", "outcome": "HIT", "pct": 6, "when": "risp" } ] },
+    { "count": 4, "label": "득점권 안타 +12%", "effects": [ { "kind": "outcome", "who": "members", "outcome": "HIT", "pct": 12, "when": "risp" } ] } ] },
+  { "id": "veteran", "nameKo": "베테랑", "kind": "batter", "summary": "타선 전체 소폭 보조", "tiers": [
+    { "count": 2, "label": "전 타자 컨택·선구안 +2%", "effects": [ { "kind": "stat", "who": "allBatters", "stat": "contact", "pct": 2 }, { "kind": "stat", "who": "allBatters", "stat": "eye", "pct": 2 } ] },
+    { "count": 4, "label": "전 타자 컨택·선구안 +4%, 삼진 -5%", "effects": [ { "kind": "stat", "who": "allBatters", "stat": "contact", "pct": 4 }, { "kind": "stat", "who": "allBatters", "stat": "eye", "pct": 4 }, { "kind": "outcome", "who": "allBatters", "outcome": "K", "pct": -5 } ] } ] },
+  { "id": "fireballer", "nameKo": "파이어볼러", "kind": "pitcher", "summary": "탈삼진 능력", "tiers": [
+    { "count": 1, "label": "구위 +6%, 탈삼진 +12%", "effects": [ { "kind": "stat", "who": "pitcher", "stat": "stuff", "pct": 6 }, { "kind": "allow", "outcome": "K", "pct": 12 } ] } ] },
+  { "id": "control", "nameKo": "제구장인", "kind": "pitcher", "summary": "볼넷 억제", "tiers": [
+    { "count": 1, "label": "제구 +8%, 볼넷 허용 -20%", "effects": [ { "kind": "stat", "who": "pitcher", "stat": "control", "pct": 8 }, { "kind": "allow", "outcome": "BB", "pct": -20 } ] } ] },
+  { "id": "workhorse", "nameKo": "이닝이터", "kind": "pitcher", "summary": "피로 페널티 감소", "tiers": [
+    { "count": 1, "label": "피로 -50%, 체력 +10%", "effects": [ { "kind": "fatigue", "pct": 50 }, { "kind": "stat", "who": "pitcher", "stat": "stamina", "pct": 10 } ] } ] },
+  { "id": "groundball", "nameKo": "땅볼유도형", "kind": "pitcher", "summary": "땅볼 아웃 유도", "tiers": [
+    { "count": 1, "label": "땅볼 +18%, 피홈런 -15%", "effects": [ { "kind": "allow", "outcome": "GO", "pct": 18 }, { "kind": "allow", "outcome": "HR", "pct": -15 }, { "kind": "allow", "outcome": "FO", "pct": -5 } ] } ] }
+]

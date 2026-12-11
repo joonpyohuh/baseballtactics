@@ -1,0 +1,12 @@
+[
+  { "id": "dragons", "nameKo": "블루 드래곤즈", "nameEn": "Blue Dragons", "city": "대구", "abbr": "DRG", "primary": "#2F6BFF", "secondary": "#E6EDFF", "chemName": "푸른 왕조", "chemSummary": "장타 · 홈런", "identity": "장타와 왕조", "emblem": "D" },
+  { "id": "panthers", "nameKo": "레드 팬서스", "nameEn": "Red Panthers", "city": "광주", "abbr": "PAN", "primary": "#E3263C", "secondary": "#1A1A1A", "chemName": "붉은 투혼", "chemSummary": "득점권 · 후반 클러치", "identity": "클러치와 역전", "emblem": "P" },
+  { "id": "whales", "nameKo": "오션 웨일즈", "nameEn": "Ocean Whales", "city": "부산", "abbr": "WHL", "primary": "#1FA2E0", "secondary": "#FFFFFF", "chemName": "파도의 진격", "chemSummary": "연속 안타 · 타선 연결", "identity": "공격과 연속 안타", "emblem": "W" },
+  { "id": "phoenix", "nameKo": "피닉스", "nameEn": "Phoenix", "city": "대전", "abbr": "PHX", "primary": "#FF7A2A", "secondary": "#7A1F2B", "chemName": "불멸의 불꽃", "chemSummary": "투수 구위 · 탈삼진", "identity": "투수와 탈삼진", "emblem": "F" },
+  { "id": "giants", "nameKo": "스틸 자이언츠", "nameEn": "Steel Giants", "city": "인천", "abbr": "GNT", "primary": "#A9B4C6", "secondary": "#1C2A44", "chemName": "강철의 장벽", "chemSummary": "수비력 · 실점 억제", "identity": "수비와 실점 억제", "emblem": "G" },
+  { "id": "wolves", "nameKo": "나이트 울브스", "nameEn": "Night Wolves", "city": "서울", "abbr": "WLV", "primary": "#8B5CF6", "secondary": "#1A1238", "chemName": "밤의 지배자", "chemSummary": "선구안 · 볼넷", "identity": "선구안과 출루", "emblem": "N" },
+  { "id": "foxes", "nameKo": "스톰 폭시즈", "nameEn": "Storm Foxes", "city": "수원", "abbr": "FOX", "primary": "#FF8A1F", "secondary": "#1D2B50", "chemName": "폭풍 질주", "chemSummary": "주루 · 추가 진루", "identity": "주루와 스몰볼", "emblem": "S" },
+  { "id": "rhinos", "nameKo": "그린 라이노스", "nameEn": "Green Rhinos", "city": "창원", "abbr": "RHN", "primary": "#2BA86A", "secondary": "#F2EEDB", "chemName": "압도적 돌진", "chemSummary": "강한 타구 · 장타", "identity": "파워와 강한 타구", "emblem": "R" },
+  { "id": "bears", "nameKo": "썬더 베어스", "nameEn": "Thunder Bears", "city": "고양", "abbr": "BRS", "primary": "#F5C518", "secondary": "#14234A", "chemName": "천둥의 의지", "chemSummary": "투타 균형 · 집중력", "identity": "집중력과 투타 균형", "emblem": "B" },
+  { "id": "sharks", "nameKo": "화이트 샤크스", "nameEn": "White Sharks", "city": "울산", "abbr": "SHK", "primary": "#9ADCF2", "secondary": "#16365C", "chemName": "포식자의 본능", "chemSummary": "컨택 · 연결 타격", "identity": "컨택과 연결 타선", "emblem": "W" }
+]

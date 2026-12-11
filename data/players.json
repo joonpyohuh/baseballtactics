@@ -1,0 +1,3366 @@
+[
+ {
+  "id": "dragons-01",
+  "name": "류윤호",
+  "teamId": "dragons",
+  "number": 86,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "workhorse"
+  ],
+  "stats": {
+   "stuff": 50,
+   "control": 53,
+   "break": 43,
+   "stamina": 69,
+   "fielding": 55
+  }
+ },
+ {
+  "id": "dragons-02",
+  "name": "안현준",
+  "teamId": "dragons",
+  "number": 97,
+  "cost": 1,
+  "mainPosition": "RF",
+  "subPositions": [
+   "LF",
+   "1B"
+  ],
+  "traits": [
+   "slugger",
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 56,
+   "power": 67,
+   "eye": 47,
+   "speed": 52,
+   "fielding": 46,
+   "arm": 56
+  }
+ },
+ {
+  "id": "dragons-03",
+  "name": "차시헌",
+  "teamId": "dragons",
+  "number": 16,
+  "cost": 1,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "slugger"
+  ],
+  "stats": {
+   "contact": 34,
+   "power": 62,
+   "eye": 49,
+   "speed": 40,
+   "fielding": 43,
+   "arm": 50
+  }
+ },
+ {
+  "id": "dragons-04",
+  "name": "염무진",
+  "teamId": "dragons",
+  "number": 10,
+  "cost": 1,
+  "mainPosition": "3B",
+  "subPositions": [],
+  "traits": [
+   "clutch"
+  ],
+  "stats": {
+   "contact": 45,
+   "power": 56,
+   "eye": 47,
+   "speed": 53,
+   "fielding": 49,
+   "arm": 44
+  }
+ },
+ {
+  "id": "dragons-05",
+  "name": "정원석",
+  "teamId": "dragons",
+  "number": 61,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "workhorse"
+  ],
+  "stats": {
+   "stuff": 53,
+   "control": 41,
+   "break": 50,
+   "stamina": 73,
+   "fielding": 53
+  }
+ },
+ {
+  "id": "dragons-06",
+  "name": "우인호",
+  "teamId": "dragons",
+  "number": 73,
+  "cost": 2,
+  "mainPosition": "CF",
+  "subPositions": [
+   "LF",
+   "RF"
+  ],
+  "traits": [
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 79,
+   "power": 48,
+   "eye": 46,
+   "speed": 62,
+   "fielding": 52,
+   "arm": 58
+  }
+ },
+ {
+  "id": "dragons-07",
+  "name": "신성준",
+  "teamId": "dragons",
+  "number": 88,
+  "cost": 2,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "fireballer"
+  ],
+  "stats": {
+   "stuff": 76,
+   "control": 49,
+   "break": 56,
+   "stamina": 53,
+   "fielding": 41
+  }
+ },
+ {
+  "id": "dragons-08",
+  "name": "천서진",
+  "teamId": "dragons",
+  "number": 98,
+  "cost": 2,
+  "mainPosition": "3B",
+  "subPositions": [
+   "SS",
+   "2B"
+  ],
+  "traits": [
+   "slugger"
+  ],
+  "stats": {
+   "contact": 52,
+   "power": 83,
+   "eye": 52,
+   "speed": 46,
+   "fielding": 61,
+   "arm": 61
+  }
+ },
+ {
+  "id": "dragons-09",
+  "name": "우태호",
+  "teamId": "dragons",
+  "number": 42,
+  "cost": 2,
+  "mainPosition": "2B",
+  "subPositions": [
+   "SS"
+  ],
+  "traits": [
+   "slugger",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 55,
+   "power": 79,
+   "eye": 55,
+   "speed": 56,
+   "fielding": 56,
+   "arm": 46
+  }
+ },
+ {
+  "id": "dragons-10",
+  "name": "양현준",
+  "teamId": "dragons",
+  "number": 40,
+  "cost": 3,
+  "mainPosition": "LF",
+  "subPositions": [],
+  "traits": [
+   "contactHitter",
+   "eye"
+  ],
+  "stats": {
+   "contact": 73,
+   "power": 62,
+   "eye": 75,
+   "speed": 68,
+   "fielding": 62,
+   "arm": 67
+  }
+ },
+ {
+  "id": "dragons-11",
+  "name": "차용준",
+  "teamId": "dragons",
+  "number": 90,
+  "cost": 3,
+  "mainPosition": "RF",
+  "subPositions": [],
+  "traits": [
+   "slugger",
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 70,
+   "power": 72,
+   "eye": 65,
+   "speed": 66,
+   "fielding": 64,
+   "arm": 67
+  }
+ },
+ {
+  "id": "dragons-12",
+  "name": "강시현",
+  "teamId": "dragons",
+  "number": 23,
+  "cost": 3,
+  "mainPosition": "SS",
+  "subPositions": [
+   "2B",
+   "3B"
+  ],
+  "traits": [
+   "contactHitter",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 62,
+   "power": 73,
+   "eye": 67,
+   "speed": 67,
+   "fielding": 74,
+   "arm": 66
+  }
+ },
+ {
+  "id": "dragons-13",
+  "name": "안상현",
+  "teamId": "dragons",
+  "number": 96,
+  "cost": 4,
+  "mainPosition": "1B",
+  "subPositions": [],
+  "traits": [
+   "slugger",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 59,
+   "power": 95,
+   "eye": 74,
+   "speed": 68,
+   "fielding": 60,
+   "arm": 67
+  },
+  "nickname": "푸른 대포",
+  "description": "대구 블루 드래곤즈의 레전드. 한 시즌 41홈런으로 대구의 밤하늘을 바꿔 놓은 4번 타자."
+ },
+ {
+  "id": "dragons-14",
+  "name": "박시윤",
+  "teamId": "dragons",
+  "number": 82,
+  "cost": 4,
+  "mainPosition": "LF",
+  "subPositions": [
+   "CF",
+   "RF"
+  ],
+  "traits": [
+   "slugger",
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 66,
+   "power": 90,
+   "eye": 59,
+   "speed": 61,
+   "fielding": 71,
+   "arm": 75
+  },
+  "nickname": "왕조의 문지기",
+  "description": "대구 블루 드래곤즈의 레전드. 왕조 시절 세 번의 우승을 모두 함께한 주장."
+ },
+ {
+  "id": "dragons-15",
+  "name": "방준우",
+  "teamId": "dragons",
+  "number": 32,
+  "cost": 5,
+  "mainPosition": "1B",
+  "subPositions": [
+   "RF",
+   "LF"
+  ],
+  "traits": [
+   "slugger",
+   "eye"
+  ],
+  "stats": {
+   "contact": 67,
+   "power": 99,
+   "eye": 85,
+   "speed": 70,
+   "fielding": 61,
+   "arm": 76
+  },
+  "nickname": "용왕",
+  "description": "푸른 왕조를 연 사나이. 그의 등번호는 대구에서 다시 불리지 않는다. 등번호 32번은 대구 블루 드래곤즈의 영구결번이다."
+ },
+ {
+  "id": "panthers-01",
+  "name": "정지훈",
+  "teamId": "panthers",
+  "number": 32,
+  "cost": 1,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "glove",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 42,
+   "power": 45,
+   "eye": 51,
+   "speed": 37,
+   "fielding": 75,
+   "arm": 60
+  }
+ },
+ {
+  "id": "panthers-02",
+  "name": "류인호",
+  "teamId": "panthers",
+  "number": 59,
+  "cost": 1,
+  "mainPosition": "LF",
+  "subPositions": [
+   "RF"
+  ],
+  "traits": [
+   "clutch"
+  ],
+  "stats": {
+   "contact": 60,
+   "power": 51,
+   "eye": 47,
+   "speed": 53,
+   "fielding": 52,
+   "arm": 40
+  }
+ },
+ {
+  "id": "panthers-03",
+  "name": "박석진",
+  "teamId": "panthers",
+  "number": 68,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 49,
+   "control": 60,
+   "break": 53,
+   "stamina": 49,
+   "fielding": 50
+  }
+ },
+ {
+  "id": "panthers-04",
+  "name": "방진혁",
+  "teamId": "panthers",
+  "number": 96,
+  "cost": 1,
+  "mainPosition": "2B",
+  "subPositions": [
+   "1B",
+   "SS"
+  ],
+  "traits": [
+   "clutch"
+  ],
+  "stats": {
+   "contact": 47,
+   "power": 56,
+   "eye": 40,
+   "speed": 54,
+   "fielding": 52,
+   "arm": 46
+  }
+ },
+ {
+  "id": "panthers-05",
+  "name": "여형준",
+  "teamId": "panthers",
+  "number": 42,
+  "cost": 1,
+  "mainPosition": "RF",
+  "subPositions": [
+   "1B",
+   "LF",
+   "CF"
+  ],
+  "traits": [
+   "clutch"
+  ],
+  "stats": {
+   "contact": 51,
+   "power": 54,
+   "eye": 54,
+   "speed": 44,
+   "fielding": 50,
+   "arm": 55
+  }
+ },
+ {
+  "id": "panthers-06",
+  "name": "진유준",
+  "teamId": "panthers",
+  "number": 47,
+  "cost": 2,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "veteran"
+  ],
+  "stats": {
+   "contact": 59,
+   "power": 47,
+   "eye": 54,
+   "speed": 36,
+   "fielding": 55,
+   "arm": 56
+  }
+ },
+ {
+  "id": "panthers-07",
+  "name": "양이준",
+  "teamId": "panthers",
+  "number": 97,
+  "cost": 2,
+  "mainPosition": "RF",
+  "subPositions": [
+   "LF",
+   "1B"
+  ],
+  "traits": [
+   "clutch"
+  ],
+  "stats": {
+   "contact": 64,
+   "power": 68,
+   "eye": 55,
+   "speed": 49,
+   "fielding": 57,
+   "arm": 68
+  }
+ },
+ {
+  "id": "panthers-08",
+  "name": "김현우",
+  "teamId": "panthers",
+  "number": 36,
+  "cost": 2,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 51,
+   "control": 72,
+   "break": 51,
+   "stamina": 52,
+   "fielding": 55
+  }
+ },
+ {
+  "id": "panthers-09",
+  "name": "임시현",
+  "teamId": "panthers",
+  "number": 95,
+  "cost": 2,
+  "mainPosition": "3B",
+  "subPositions": [
+   "SS",
+   "1B"
+  ],
+  "traits": [
+   "glove",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 62,
+   "power": 62,
+   "eye": 58,
+   "speed": 46,
+   "fielding": 75,
+   "arm": 74
+  }
+ },
+ {
+  "id": "panthers-10",
+  "name": "오규현",
+  "teamId": "panthers",
+  "number": 82,
+  "cost": 3,
+  "mainPosition": "LF",
+  "subPositions": [],
+  "traits": [
+   "clutch",
+   "eye"
+  ],
+  "stats": {
+   "contact": 66,
+   "power": 76,
+   "eye": 64,
+   "speed": 61,
+   "fielding": 58,
+   "arm": 65
+  }
+ },
+ {
+  "id": "panthers-11",
+  "name": "소우현",
+  "teamId": "panthers",
+  "number": 52,
+  "cost": 3,
+  "mainPosition": "1B",
+  "subPositions": [
+   "3B"
+  ],
+  "traits": [
+   "clutch",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 62,
+   "power": 83,
+   "eye": 61,
+   "speed": 66,
+   "fielding": 52,
+   "arm": 63
+  }
+ },
+ {
+  "id": "panthers-12",
+  "name": "명재윤",
+  "teamId": "panthers",
+  "number": 16,
+  "cost": 3,
+  "mainPosition": "SS",
+  "subPositions": [
+   "2B",
+   "3B"
+  ],
+  "traits": [
+   "contactHitter",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 76,
+   "power": 62,
+   "eye": 61,
+   "speed": 51,
+   "fielding": 69,
+   "arm": 69
+  }
+ },
+ {
+  "id": "panthers-13",
+  "name": "엄태호",
+  "teamId": "panthers",
+  "number": 54,
+  "cost": 4,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control",
+   "workhorse"
+  ],
+  "stats": {
+   "stuff": 68,
+   "control": 78,
+   "break": 68,
+   "stamina": 69,
+   "fielding": 45
+  },
+  "nickname": "9회의 사나이",
+  "description": "광주 레드 팬서스의 레전드. 9회에만 끝내기 안타 11개. 광주 팬들이 마지막까지 자리를 지키는 이유."
+ },
+ {
+  "id": "panthers-14",
+  "name": "이로운",
+  "teamId": "panthers",
+  "number": 34,
+  "cost": 4,
+  "mainPosition": "CF",
+  "subPositions": [
+   "RF"
+  ],
+  "traits": [
+   "glove",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 74,
+   "power": 71,
+   "eye": 61,
+   "speed": 85,
+   "fielding": 85,
+   "arm": 76
+  },
+  "nickname": "붉은 심장",
+  "description": "광주 레드 팬서스의 레전드. 부상을 안고 뛴 한국시리즈 7차전의 결승타로 기억된다."
+ },
+ {
+  "id": "panthers-15",
+  "name": "석상훈",
+  "teamId": "panthers",
+  "number": 1,
+  "cost": 5,
+  "mainPosition": "SS",
+  "subPositions": [
+   "3B",
+   "2B"
+  ],
+  "traits": [
+   "clutch",
+   "speedster"
+  ],
+  "stats": {
+   "contact": 81,
+   "power": 79,
+   "eye": 69,
+   "speed": 97,
+   "fielding": 88,
+   "arm": 78
+  },
+  "nickname": "광주의 맹수",
+  "description": "역전의 팬서스를 상징하는 이름. 영구결번식 날 비가 그쳤다는 전설이 있다. 등번호 1번은 광주 레드 팬서스의 영구결번이다."
+ },
+ {
+  "id": "whales-01",
+  "name": "도지훈",
+  "teamId": "whales",
+  "number": 57,
+  "cost": 1,
+  "mainPosition": "2B",
+  "subPositions": [],
+  "traits": [
+   "speedster"
+  ],
+  "stats": {
+   "contact": 44,
+   "power": 48,
+   "eye": 38,
+   "speed": 74,
+   "fielding": 44,
+   "arm": 52
+  }
+ },
+ {
+  "id": "whales-02",
+  "name": "박서진",
+  "teamId": "whales",
+  "number": 50,
+  "cost": 1,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 74,
+   "power": 40,
+   "eye": 40,
+   "speed": 36,
+   "fielding": 52,
+   "arm": 59
+  }
+ },
+ {
+  "id": "whales-03",
+  "name": "소주환",
+  "teamId": "whales",
+  "number": 94,
+  "cost": 1,
+  "mainPosition": "2B",
+  "subPositions": [
+   "SS",
+   "1B",
+   "3B"
+  ],
+  "traits": [
+   "glove",
+   "speedster"
+  ],
+  "stats": {
+   "contact": 38,
+   "power": 39,
+   "eye": 48,
+   "speed": 57,
+   "fielding": 68,
+   "arm": 56
+  }
+ },
+ {
+  "id": "whales-04",
+  "name": "선동현",
+  "teamId": "whales",
+  "number": 13,
+  "cost": 1,
+  "mainPosition": "SS",
+  "subPositions": [],
+  "traits": [
+   "speedster"
+  ],
+  "stats": {
+   "contact": 49,
+   "power": 50,
+   "eye": 47,
+   "speed": 71,
+   "fielding": 57,
+   "arm": 54
+  }
+ },
+ {
+  "id": "whales-05",
+  "name": "전종현",
+  "teamId": "whales",
+  "number": 30,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 37,
+   "control": 64,
+   "break": 50,
+   "stamina": 56,
+   "fielding": 52
+  }
+ },
+ {
+  "id": "whales-06",
+  "name": "여남규",
+  "teamId": "whales",
+  "number": 90,
+  "cost": 2,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 54,
+   "control": 66,
+   "break": 52,
+   "stamina": 59,
+   "fielding": 51
+  }
+ },
+ {
+  "id": "whales-07",
+  "name": "손시현",
+  "teamId": "whales",
+  "number": 48,
+  "cost": 2,
+  "mainPosition": "3B",
+  "subPositions": [
+   "SS"
+  ],
+  "traits": [
+   "clutch",
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 79,
+   "power": 57,
+   "eye": 45,
+   "speed": 51,
+   "fielding": 48,
+   "arm": 53
+  }
+ },
+ {
+  "id": "whales-08",
+  "name": "권찬영",
+  "teamId": "whales",
+  "number": 56,
+  "cost": 2,
+  "mainPosition": "LF",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "contactHitter",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 74,
+   "power": 67,
+   "eye": 60,
+   "speed": 60,
+   "fielding": 53,
+   "arm": 45
+  }
+ },
+ {
+  "id": "whales-09",
+  "name": "최원석",
+  "teamId": "whales",
+  "number": 32,
+  "cost": 2,
+  "mainPosition": "LF",
+  "subPositions": [
+   "CF",
+   "RF"
+  ],
+  "traits": [
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 72,
+   "power": 54,
+   "eye": 53,
+   "speed": 45,
+   "fielding": 58,
+   "arm": 50
+  }
+ },
+ {
+  "id": "whales-10",
+  "name": "변기태",
+  "teamId": "whales",
+  "number": 75,
+  "cost": 3,
+  "mainPosition": "1B",
+  "subPositions": [
+   "3B"
+  ],
+  "traits": [
+   "clutch",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 65,
+   "power": 88,
+   "eye": 63,
+   "speed": 55,
+   "fielding": 54,
+   "arm": 68
+  }
+ },
+ {
+  "id": "whales-11",
+  "name": "안시현",
+  "teamId": "whales",
+  "number": 66,
+  "cost": 3,
+  "mainPosition": "RF",
+  "subPositions": [
+   "CF"
+  ],
+  "traits": [
+   "contactHitter",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 75,
+   "power": 65,
+   "eye": 65,
+   "speed": 61,
+   "fielding": 65,
+   "arm": 74
+  }
+ },
+ {
+  "id": "whales-12",
+  "name": "허현우",
+  "teamId": "whales",
+  "number": 9,
+  "cost": 3,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 56,
+   "control": 72,
+   "break": 54,
+   "stamina": 54,
+   "fielding": 54
+  }
+ },
+ {
+  "id": "whales-13",
+  "name": "전은호",
+  "teamId": "whales",
+  "number": 19,
+  "cost": 4,
+  "mainPosition": "1B",
+  "subPositions": [
+   "LF"
+  ],
+  "traits": [
+   "clutch",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 83,
+   "power": 80,
+   "eye": 73,
+   "speed": 54,
+   "fielding": 57,
+   "arm": 59
+  },
+  "nickname": "파도타기",
+  "description": "부산 오션 웨일즈의 레전드. 23경기 연속 안타. 부산 타선을 한 줄로 이은 연결고리."
+ },
+ {
+  "id": "whales-14",
+  "name": "윤준우",
+  "teamId": "whales",
+  "number": 81,
+  "cost": 4,
+  "mainPosition": "CF",
+  "subPositions": [
+   "RF",
+   "LF"
+  ],
+  "traits": [
+   "contactHitter",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 85,
+   "power": 69,
+   "eye": 67,
+   "speed": 77,
+   "fielding": 72,
+   "arm": 69
+  },
+  "nickname": "등대",
+  "description": "부산 오션 웨일즈의 레전드. 15년간 오션 웨일즈의 중심을 지킨 리드오프."
+ },
+ {
+  "id": "whales-15",
+  "name": "설주환",
+  "teamId": "whales",
+  "number": 14,
+  "cost": 5,
+  "mainPosition": "CF",
+  "subPositions": [
+   "RF"
+  ],
+  "traits": [
+   "clutch",
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 98,
+   "power": 86,
+   "eye": 67,
+   "speed": 89,
+   "fielding": 83,
+   "arm": 68
+  },
+  "nickname": "고래의 노래",
+  "description": "사직 바닷바람을 가르던 스윙. 부산 야구의 낭만 그 자체. 등번호 14번은 부산 오션 웨일즈의 영구결번이다."
+ },
+ {
+  "id": "phoenix-01",
+  "name": "전경태",
+  "teamId": "phoenix",
+  "number": 30,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "fireballer"
+  ],
+  "stats": {
+   "stuff": 69,
+   "control": 33,
+   "break": 40,
+   "stamina": 47,
+   "fielding": 50
+  }
+ },
+ {
+  "id": "phoenix-02",
+  "name": "송서준",
+  "teamId": "phoenix",
+  "number": 81,
+  "cost": 1,
+  "mainPosition": "1B",
+  "subPositions": [
+   "RF"
+  ],
+  "traits": [
+   "veteran",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 56,
+   "power": 63,
+   "eye": 60,
+   "speed": 40,
+   "fielding": 43,
+   "arm": 39
+  }
+ },
+ {
+  "id": "phoenix-03",
+  "name": "도시후",
+  "teamId": "phoenix",
+  "number": 27,
+  "cost": 1,
+  "mainPosition": "SS",
+  "subPositions": [
+   "2B"
+  ],
+  "traits": [
+   "veteran",
+   "glove"
+  ],
+  "stats": {
+   "contact": 45,
+   "power": 47,
+   "eye": 56,
+   "speed": 50,
+   "fielding": 75,
+   "arm": 62
+  }
+ },
+ {
+  "id": "phoenix-04",
+  "name": "여한솔",
+  "teamId": "phoenix",
+  "number": 21,
+  "cost": 1,
+  "mainPosition": "1B",
+  "subPositions": [
+   "LF",
+   "3B"
+  ],
+  "traits": [
+   "eye",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 39,
+   "power": 59,
+   "eye": 67,
+   "speed": 49,
+   "fielding": 42,
+   "arm": 39
+  }
+ },
+ {
+  "id": "phoenix-05",
+  "name": "기세훈",
+  "teamId": "phoenix",
+  "number": 15,
+  "cost": 1,
+  "mainPosition": "SS",
+  "subPositions": [
+   "3B",
+   "2B"
+  ],
+  "traits": [
+   "glove",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 43,
+   "power": 47,
+   "eye": 48,
+   "speed": 50,
+   "fielding": 75,
+   "arm": 69
+  }
+ },
+ {
+  "id": "phoenix-06",
+  "name": "이수현",
+  "teamId": "phoenix",
+  "number": 2,
+  "cost": 2,
+  "mainPosition": "RF",
+  "subPositions": [
+   "1B",
+   "CF"
+  ],
+  "traits": [
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 76,
+   "power": 43,
+   "eye": 49,
+   "speed": 58,
+   "fielding": 61,
+   "arm": 59
+  }
+ },
+ {
+  "id": "phoenix-07",
+  "name": "최대현",
+  "teamId": "phoenix",
+  "number": 31,
+  "cost": 2,
+  "mainPosition": "LF",
+  "subPositions": [
+   "CF"
+  ],
+  "traits": [
+   "veteran"
+  ],
+  "stats": {
+   "contact": 53,
+   "power": 59,
+   "eye": 63,
+   "speed": 51,
+   "fielding": 64,
+   "arm": 47
+  }
+ },
+ {
+  "id": "phoenix-08",
+  "name": "이유준",
+  "teamId": "phoenix",
+  "number": 11,
+  "cost": 2,
+  "mainPosition": "2B",
+  "subPositions": [],
+  "traits": [
+   "veteran"
+  ],
+  "stats": {
+   "contact": 58,
+   "power": 47,
+   "eye": 66,
+   "speed": 50,
+   "fielding": 67,
+   "arm": 56
+  }
+ },
+ {
+  "id": "phoenix-09",
+  "name": "정도윤",
+  "teamId": "phoenix",
+  "number": 96,
+  "cost": 2,
+  "mainPosition": "3B",
+  "subPositions": [
+   "1B",
+   "SS"
+  ],
+  "traits": [
+   "clutch"
+  ],
+  "stats": {
+   "contact": 68,
+   "power": 57,
+   "eye": 58,
+   "speed": 53,
+   "fielding": 49,
+   "arm": 66
+  }
+ },
+ {
+  "id": "phoenix-10",
+  "name": "오재훈",
+  "teamId": "phoenix",
+  "number": 46,
+  "cost": 3,
+  "mainPosition": "CF",
+  "subPositions": [
+   "RF",
+   "LF"
+  ],
+  "traits": [
+   "glove",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 65,
+   "power": 55,
+   "eye": 57,
+   "speed": 64,
+   "fielding": 80,
+   "arm": 72
+  }
+ },
+ {
+  "id": "phoenix-11",
+  "name": "노민준",
+  "teamId": "phoenix",
+  "number": 6,
+  "cost": 3,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "fireballer"
+  ],
+  "stats": {
+   "stuff": 82,
+   "control": 59,
+   "break": 63,
+   "stamina": 64,
+   "fielding": 41
+  }
+ },
+ {
+  "id": "phoenix-12",
+  "name": "정시후",
+  "teamId": "phoenix",
+  "number": 36,
+  "cost": 3,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "glove",
+   "eye"
+  ],
+  "stats": {
+   "contact": 52,
+   "power": 53,
+   "eye": 76,
+   "speed": 57,
+   "fielding": 78,
+   "arm": 75
+  }
+ },
+ {
+  "id": "phoenix-13",
+  "name": "선건희",
+  "teamId": "phoenix",
+  "number": 91,
+  "cost": 4,
+  "mainPosition": "RF",
+  "subPositions": [
+   "LF",
+   "CF",
+   "1B"
+  ],
+  "traits": [
+   "glove",
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 72,
+   "power": 59,
+   "eye": 59,
+   "speed": 71,
+   "fielding": 79,
+   "arm": 81
+  },
+  "nickname": "불꽃 직구",
+  "description": "대전 피닉스의 레전드. 한 경기 17탈삼진, 리그 기록 보유자."
+ },
+ {
+  "id": "phoenix-14",
+  "name": "현영재",
+  "teamId": "phoenix",
+  "number": 3,
+  "cost": 4,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "veteran",
+   "eye"
+  ],
+  "stats": {
+   "contact": 77,
+   "power": 63,
+   "eye": 93,
+   "speed": 56,
+   "fielding": 69,
+   "arm": 79
+  },
+  "nickname": "잿빛 마술사",
+  "description": "대전 피닉스의 레전드. 꺾이는 공 하나로 10년을 버틴 기교파 에이스."
+ },
+ {
+  "id": "phoenix-15",
+  "name": "엄민우",
+  "teamId": "phoenix",
+  "number": 74,
+  "cost": 5,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "fireballer",
+   "control"
+  ],
+  "stats": {
+   "stuff": 96,
+   "control": 73,
+   "break": 79,
+   "stamina": 60,
+   "fielding": 60
+  },
+  "nickname": "불사조",
+  "description": "팔꿈치 수술 두 번을 딛고 돌아온 영원한 에이스. 등번호 74번은 대전 피닉스의 영구결번이다."
+ },
+ {
+  "id": "giants-01",
+  "name": "남은호",
+  "teamId": "giants",
+  "number": 22,
+  "cost": 1,
+  "mainPosition": "2B",
+  "subPositions": [],
+  "traits": [
+   "speedster"
+  ],
+  "stats": {
+   "contact": 47,
+   "power": 36,
+   "eye": 43,
+   "speed": 74,
+   "fielding": 60,
+   "arm": 49
+  }
+ },
+ {
+  "id": "giants-02",
+  "name": "소현준",
+  "teamId": "giants",
+  "number": 68,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 37,
+   "control": 63,
+   "break": 51,
+   "stamina": 51,
+   "fielding": 42
+  }
+ },
+ {
+  "id": "giants-03",
+  "name": "이범수",
+  "teamId": "giants",
+  "number": 87,
+  "cost": 1,
+  "mainPosition": "SS",
+  "subPositions": [],
+  "traits": [
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 76,
+   "power": 48,
+   "eye": 49,
+   "speed": 53,
+   "fielding": 65,
+   "arm": 61
+  }
+ },
+ {
+  "id": "giants-04",
+  "name": "표현우",
+  "teamId": "giants",
+  "number": 35,
+  "cost": 1,
+  "mainPosition": "1B",
+  "subPositions": [
+   "LF"
+  ],
+  "traits": [
+   "glove"
+  ],
+  "stats": {
+   "contact": 39,
+   "power": 57,
+   "eye": 45,
+   "speed": 44,
+   "fielding": 71,
+   "arm": 66
+  }
+ },
+ {
+  "id": "giants-05",
+  "name": "방서후",
+  "teamId": "giants",
+  "number": 51,
+  "cost": 1,
+  "mainPosition": "2B",
+  "subPositions": [
+   "SS",
+   "1B"
+  ],
+  "traits": [
+   "glove"
+  ],
+  "stats": {
+   "contact": 38,
+   "power": 50,
+   "eye": 54,
+   "speed": 45,
+   "fielding": 82,
+   "arm": 61
+  }
+ },
+ {
+  "id": "giants-06",
+  "name": "원태민",
+  "teamId": "giants",
+  "number": 9,
+  "cost": 2,
+  "mainPosition": "LF",
+  "subPositions": [
+   "RF",
+   "1B",
+   "CF"
+  ],
+  "traits": [
+   "glove"
+  ],
+  "stats": {
+   "contact": 47,
+   "power": 63,
+   "eye": 45,
+   "speed": 51,
+   "fielding": 86,
+   "arm": 63
+  }
+ },
+ {
+  "id": "giants-07",
+  "name": "정규현",
+  "teamId": "giants",
+  "number": 84,
+  "cost": 2,
+  "mainPosition": "3B",
+  "subPositions": [
+   "2B",
+   "1B"
+  ],
+  "traits": [
+   "glove",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 45,
+   "power": 75,
+   "eye": 55,
+   "speed": 56,
+   "fielding": 86,
+   "arm": 67
+  }
+ },
+ {
+  "id": "giants-08",
+  "name": "강우현",
+  "teamId": "giants",
+  "number": 61,
+  "cost": 2,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 43,
+   "control": 66,
+   "break": 48,
+   "stamina": 46,
+   "fielding": 53
+  }
+ },
+ {
+  "id": "giants-09",
+  "name": "위지호",
+  "teamId": "giants",
+  "number": 13,
+  "cost": 2,
+  "mainPosition": "CF",
+  "subPositions": [
+   "LF"
+  ],
+  "traits": [
+   "glove"
+  ],
+  "stats": {
+   "contact": 48,
+   "power": 50,
+   "eye": 58,
+   "speed": 65,
+   "fielding": 86,
+   "arm": 70
+  }
+ },
+ {
+  "id": "giants-10",
+  "name": "도현수",
+  "teamId": "giants",
+  "number": 69,
+  "cost": 3,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 56,
+   "control": 77,
+   "break": 66,
+   "stamina": 55,
+   "fielding": 56
+  }
+ },
+ {
+  "id": "giants-11",
+  "name": "조수현",
+  "teamId": "giants",
+  "number": 1,
+  "cost": 3,
+  "mainPosition": "CF",
+  "subPositions": [
+   "LF"
+  ],
+  "traits": [
+   "speedster",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 57,
+   "power": 52,
+   "eye": 58,
+   "speed": 88,
+   "fielding": 73,
+   "arm": 61
+  }
+ },
+ {
+  "id": "giants-12",
+  "name": "나민우",
+  "teamId": "giants",
+  "number": 30,
+  "cost": 3,
+  "mainPosition": "RF",
+  "subPositions": [
+   "1B",
+   "CF"
+  ],
+  "traits": [
+   "contactHitter",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 77,
+   "power": 61,
+   "eye": 63,
+   "speed": 62,
+   "fielding": 73,
+   "arm": 64
+  }
+ },
+ {
+  "id": "giants-13",
+  "name": "전승민",
+  "teamId": "giants",
+  "number": 33,
+  "cost": 4,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "glove",
+   "eye"
+  ],
+  "stats": {
+   "contact": 70,
+   "power": 64,
+   "eye": 73,
+   "speed": 58,
+   "fielding": 95,
+   "arm": 91
+  },
+  "nickname": "강철 미트",
+  "description": "인천 스틸 자이언츠의 레전드. 도루 저지율 4할. 인천의 안방을 지킨 철벽 포수."
+ },
+ {
+  "id": "giants-14",
+  "name": "류우석",
+  "teamId": "giants",
+  "number": 32,
+  "cost": 4,
+  "mainPosition": "SS",
+  "subPositions": [
+   "3B"
+  ],
+  "traits": [
+   "glove",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 72,
+   "power": 73,
+   "eye": 61,
+   "speed": 71,
+   "fielding": 95,
+   "arm": 89
+  },
+  "nickname": "인천의 성벽",
+  "description": "인천 스틸 자이언츠의 레전드. 무실책 시즌 3회. 그라운드의 모든 공이 그를 향했다."
+ },
+ {
+  "id": "giants-15",
+  "name": "장태건",
+  "teamId": "giants",
+  "number": 64,
+  "cost": 5,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "glove",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 75,
+   "power": 69,
+   "eye": 80,
+   "speed": 65,
+   "fielding": 99,
+   "arm": 94
+  },
+  "nickname": "거인",
+  "description": "스틸 자이언츠 그 자체. 그가 앉은 홈플레이트는 성역이었다. 등번호 64번은 인천 스틸 자이언츠의 영구결번이다."
+ },
+ {
+  "id": "wolves-01",
+  "name": "송이찬",
+  "teamId": "wolves",
+  "number": 85,
+  "cost": 1,
+  "mainPosition": "LF",
+  "subPositions": [
+   "1B",
+   "CF"
+  ],
+  "traits": [
+   "slugger"
+  ],
+  "stats": {
+   "contact": 44,
+   "power": 71,
+   "eye": 50,
+   "speed": 50,
+   "fielding": 44,
+   "arm": 44
+  }
+ },
+ {
+  "id": "wolves-02",
+  "name": "조주환",
+  "teamId": "wolves",
+  "number": 16,
+  "cost": 1,
+  "mainPosition": "1B",
+  "subPositions": [
+   "3B",
+   "LF"
+  ],
+  "traits": [
+   "eye"
+  ],
+  "stats": {
+   "contact": 55,
+   "power": 60,
+   "eye": 78,
+   "speed": 38,
+   "fielding": 33,
+   "arm": 39
+  }
+ },
+ {
+  "id": "wolves-03",
+  "name": "안지환",
+  "teamId": "wolves",
+  "number": 61,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "workhorse"
+  ],
+  "stats": {
+   "stuff": 46,
+   "control": 52,
+   "break": 41,
+   "stamina": 81,
+   "fielding": 46
+  }
+ },
+ {
+  "id": "wolves-04",
+  "name": "노준우",
+  "teamId": "wolves",
+  "number": 45,
+  "cost": 1,
+  "mainPosition": "CF",
+  "subPositions": [
+   "RF"
+  ],
+  "traits": [
+   "eye"
+  ],
+  "stats": {
+   "contact": 53,
+   "power": 41,
+   "eye": 73,
+   "speed": 48,
+   "fielding": 44,
+   "arm": 42
+  }
+ },
+ {
+  "id": "wolves-05",
+  "name": "명현우",
+  "teamId": "wolves",
+  "number": 20,
+  "cost": 1,
+  "mainPosition": "1B",
+  "subPositions": [],
+  "traits": [
+   "eye"
+  ],
+  "stats": {
+   "contact": 40,
+   "power": 48,
+   "eye": 73,
+   "speed": 49,
+   "fielding": 32,
+   "arm": 49
+  }
+ },
+ {
+  "id": "wolves-06",
+  "name": "김형준",
+  "teamId": "wolves",
+  "number": 19,
+  "cost": 2,
+  "mainPosition": "SS",
+  "subPositions": [
+   "3B",
+   "2B"
+  ],
+  "traits": [
+   "eye"
+  ],
+  "stats": {
+   "contact": 51,
+   "power": 46,
+   "eye": 84,
+   "speed": 61,
+   "fielding": 55,
+   "arm": 64
+  }
+ },
+ {
+  "id": "wolves-07",
+  "name": "윤로운",
+  "teamId": "wolves",
+  "number": 47,
+  "cost": 2,
+  "mainPosition": "2B",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "eye",
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 75,
+   "power": 43,
+   "eye": 78,
+   "speed": 55,
+   "fielding": 58,
+   "arm": 57
+  }
+ },
+ {
+  "id": "wolves-08",
+  "name": "염서후",
+  "teamId": "wolves",
+  "number": 28,
+  "cost": 2,
+  "mainPosition": "2B",
+  "subPositions": [],
+  "traits": [
+   "eye"
+  ],
+  "stats": {
+   "contact": 55,
+   "power": 53,
+   "eye": 86,
+   "speed": 50,
+   "fielding": 61,
+   "arm": 49
+  }
+ },
+ {
+  "id": "wolves-09",
+  "name": "황우석",
+  "teamId": "wolves",
+  "number": 67,
+  "cost": 2,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 52,
+   "control": 77,
+   "break": 54,
+   "stamina": 54,
+   "fielding": 47
+  }
+ },
+ {
+  "id": "wolves-10",
+  "name": "남로운",
+  "teamId": "wolves",
+  "number": 31,
+  "cost": 3,
+  "mainPosition": "CF",
+  "subPositions": [
+   "LF",
+   "RF"
+  ],
+  "traits": [
+   "eye",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 60,
+   "power": 68,
+   "eye": 90,
+   "speed": 70,
+   "fielding": 69,
+   "arm": 64
+  }
+ },
+ {
+  "id": "wolves-11",
+  "name": "이인호",
+  "teamId": "wolves",
+  "number": 78,
+  "cost": 3,
+  "mainPosition": "3B",
+  "subPositions": [],
+  "traits": [
+   "eye",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 66,
+   "power": 72,
+   "eye": 77,
+   "speed": 58,
+   "fielding": 65,
+   "arm": 60
+  }
+ },
+ {
+  "id": "wolves-12",
+  "name": "강범수",
+  "teamId": "wolves",
+  "number": 83,
+  "cost": 3,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "workhorse"
+  ],
+  "stats": {
+   "stuff": 65,
+   "control": 60,
+   "break": 64,
+   "stamina": 76,
+   "fielding": 54
+  }
+ },
+ {
+  "id": "wolves-13",
+  "name": "조현수",
+  "teamId": "wolves",
+  "number": 2,
+  "cost": 4,
+  "mainPosition": "RF",
+  "subPositions": [
+   "CF"
+  ],
+  "traits": [
+   "slugger",
+   "contactHitter"
+  ],
+  "stats": {
+   "contact": 74,
+   "power": 89,
+   "eye": 82,
+   "speed": 66,
+   "fielding": 75,
+   "arm": 83
+  },
+  "nickname": "한밤의 눈",
+  "description": "서울 나이트 울브스의 레전드. 한 시즌 볼넷 118개. 투수들이 가장 싫어한 타자."
+ },
+ {
+  "id": "wolves-14",
+  "name": "백기현",
+  "teamId": "wolves",
+  "number": 70,
+  "cost": 4,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "eye",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 69,
+   "power": 69,
+   "eye": 95,
+   "speed": 58,
+   "fielding": 81,
+   "arm": 71
+  },
+  "nickname": "달빛 리드오프",
+  "description": "서울 나이트 울브스의 레전드. 출루율 0.450의 리드오프. 밤 경기의 주인공."
+ },
+ {
+  "id": "wolves-15",
+  "name": "김남규",
+  "teamId": "wolves",
+  "number": 98,
+  "cost": 5,
+  "mainPosition": "LF",
+  "subPositions": [
+   "RF",
+   "1B",
+   "CF"
+  ],
+  "traits": [
+   "eye",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 77,
+   "power": 93,
+   "eye": 99,
+   "speed": 81,
+   "fielding": 73,
+   "arm": 73
+  },
+  "nickname": "늑대왕",
+  "description": "서울의 밤을 지배한 선구안. 무리를 이끈 영원한 캡틴. 등번호 98번은 서울 나이트 울브스의 영구결번이다."
+ },
+ {
+  "id": "foxes-01",
+  "name": "우범수",
+  "teamId": "foxes",
+  "number": 59,
+  "cost": 1,
+  "mainPosition": "SS",
+  "subPositions": [
+   "3B"
+  ],
+  "traits": [
+   "speedster",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 52,
+   "power": 37,
+   "eye": 57,
+   "speed": 78,
+   "fielding": 55,
+   "arm": 54
+  }
+ },
+ {
+  "id": "foxes-02",
+  "name": "강태경",
+  "teamId": "foxes",
+  "number": 83,
+  "cost": 1,
+  "mainPosition": "LF",
+  "subPositions": [],
+  "traits": [
+   "slugger"
+  ],
+  "stats": {
+   "contact": 33,
+   "power": 68,
+   "eye": 48,
+   "speed": 48,
+   "fielding": 49,
+   "arm": 47
+  }
+ },
+ {
+  "id": "foxes-03",
+  "name": "주창민",
+  "teamId": "foxes",
+  "number": 93,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "groundball"
+  ],
+  "stats": {
+   "stuff": 42,
+   "control": 42,
+   "break": 65,
+   "stamina": 42,
+   "fielding": 47
+  }
+ },
+ {
+  "id": "foxes-04",
+  "name": "송상우",
+  "teamId": "foxes",
+  "number": 41,
+  "cost": 1,
+  "mainPosition": "CF",
+  "subPositions": [
+   "LF",
+   "RF"
+  ],
+  "traits": [
+   "speedster"
+  ],
+  "stats": {
+   "contact": 39,
+   "power": 33,
+   "eye": 46,
+   "speed": 82,
+   "fielding": 47,
+   "arm": 52
+  }
+ },
+ {
+  "id": "foxes-05",
+  "name": "권정훈",
+  "teamId": "foxes",
+  "number": 32,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 37,
+   "control": 62,
+   "break": 51,
+   "stamina": 49,
+   "fielding": 57
+  }
+ },
+ {
+  "id": "foxes-06",
+  "name": "진지원",
+  "teamId": "foxes",
+  "number": 61,
+  "cost": 2,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "groundball"
+  ],
+  "stats": {
+   "stuff": 52,
+   "control": 57,
+   "break": 71,
+   "stamina": 54,
+   "fielding": 53
+  }
+ },
+ {
+  "id": "foxes-07",
+  "name": "왕대현",
+  "teamId": "foxes",
+  "number": 9,
+  "cost": 2,
+  "mainPosition": "LF",
+  "subPositions": [],
+  "traits": [
+   "speedster",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 54,
+   "power": 59,
+   "eye": 46,
+   "speed": 80,
+   "fielding": 57,
+   "arm": 60
+  }
+ },
+ {
+  "id": "foxes-08",
+  "name": "나동하",
+  "teamId": "foxes",
+  "number": 38,
+  "cost": 2,
+  "mainPosition": "RF",
+  "subPositions": [
+   "LF",
+   "CF"
+  ],
+  "traits": [
+   "speedster",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 66,
+   "power": 49,
+   "eye": 57,
+   "speed": 80,
+   "fielding": 58,
+   "arm": 64
+  }
+ },
+ {
+  "id": "foxes-09",
+  "name": "우태윤",
+  "teamId": "foxes",
+  "number": 1,
+  "cost": 2,
+  "mainPosition": "2B",
+  "subPositions": [],
+  "traits": [
+   "speedster"
+  ],
+  "stats": {
+   "contact": 62,
+   "power": 51,
+   "eye": 46,
+   "speed": 86,
+   "fielding": 57,
+   "arm": 55
+  }
+ },
+ {
+  "id": "foxes-10",
+  "name": "황우현",
+  "teamId": "foxes",
+  "number": 6,
+  "cost": 3,
+  "mainPosition": "SS",
+  "subPositions": [
+   "3B",
+   "2B"
+  ],
+  "traits": [
+   "glove",
+   "speedster"
+  ],
+  "stats": {
+   "contact": 52,
+   "power": 61,
+   "eye": 59,
+   "speed": 90,
+   "fielding": 87,
+   "arm": 69
+  }
+ },
+ {
+  "id": "foxes-11",
+  "name": "선기태",
+  "teamId": "foxes",
+  "number": 66,
+  "cost": 3,
+  "mainPosition": "1B",
+  "subPositions": [
+   "3B",
+   "LF"
+  ],
+  "traits": [
+   "speedster",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 69,
+   "power": 72,
+   "eye": 55,
+   "speed": 90,
+   "fielding": 52,
+   "arm": 55
+  }
+ },
+ {
+  "id": "foxes-12",
+  "name": "강용준",
+  "teamId": "foxes",
+  "number": 96,
+  "cost": 3,
+  "mainPosition": "CF",
+  "subPositions": [
+   "LF",
+   "RF"
+  ],
+  "traits": [
+   "speedster",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 53,
+   "power": 48,
+   "eye": 60,
+   "speed": 90,
+   "fielding": 63,
+   "arm": 52
+  }
+ },
+ {
+  "id": "foxes-13",
+  "name": "진로운",
+  "teamId": "foxes",
+  "number": 90,
+  "cost": 4,
+  "mainPosition": "3B",
+  "subPositions": [
+   "2B",
+   "SS"
+  ],
+  "traits": [
+   "clutch",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 76,
+   "power": 81,
+   "eye": 66,
+   "speed": 81,
+   "fielding": 67,
+   "arm": 81
+  },
+  "nickname": "질풍",
+  "description": "수원 스톰 폭시즈의 레전드. 시즌 72도루. 1루에 서면 경기장 전체가 숨을 죽였다."
+ },
+ {
+  "id": "foxes-14",
+  "name": "원태현",
+  "teamId": "foxes",
+  "number": 18,
+  "cost": 4,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "speedster",
+   "eye"
+  ],
+  "stats": {
+   "contact": 73,
+   "power": 68,
+   "eye": 82,
+   "speed": 88,
+   "fielding": 71,
+   "arm": 72
+  },
+  "nickname": "도루왕",
+  "description": "수원 스톰 폭시즈의 레전드. 도루 성공률 9할. 수원의 모든 베이스가 그의 것이었다."
+ },
+ {
+  "id": "foxes-15",
+  "name": "안형준",
+  "teamId": "foxes",
+  "number": 10,
+  "cost": 5,
+  "mainPosition": "2B",
+  "subPositions": [
+   "3B",
+   "1B"
+  ],
+  "traits": [
+   "speedster",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 81,
+   "power": 79,
+   "eye": 82,
+   "speed": 99,
+   "fielding": 87,
+   "arm": 67
+  },
+  "nickname": "폭풍의 여우",
+  "description": "스몰볼의 완성자. 번트 하나로 경기를 뒤집던 남자. 등번호 10번은 수원 스톰 폭시즈의 영구결번이다."
+ },
+ {
+  "id": "rhinos-01",
+  "name": "안해성",
+  "teamId": "rhinos",
+  "number": 46,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "fireballer"
+  ],
+  "stats": {
+   "stuff": 62,
+   "control": 38,
+   "break": 52,
+   "stamina": 42,
+   "fielding": 52
+  }
+ },
+ {
+  "id": "rhinos-02",
+  "name": "주원석",
+  "teamId": "rhinos",
+  "number": 95,
+  "cost": 1,
+  "mainPosition": "RF",
+  "subPositions": [
+   "LF",
+   "1B"
+  ],
+  "traits": [
+   "slugger"
+  ],
+  "stats": {
+   "contact": 38,
+   "power": 78,
+   "eye": 54,
+   "speed": 43,
+   "fielding": 53,
+   "arm": 47
+  }
+ },
+ {
+  "id": "rhinos-03",
+  "name": "권인호",
+  "teamId": "rhinos",
+  "number": 41,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "fireballer"
+  ],
+  "stats": {
+   "stuff": 71,
+   "control": 45,
+   "break": 49,
+   "stamina": 53,
+   "fielding": 44
+  }
+ },
+ {
+  "id": "rhinos-04",
+  "name": "도지후",
+  "teamId": "rhinos",
+  "number": 40,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "fireballer"
+  ],
+  "stats": {
+   "stuff": 68,
+   "control": 37,
+   "break": 50,
+   "stamina": 43,
+   "fielding": 54
+  }
+ },
+ {
+  "id": "rhinos-05",
+  "name": "구민재",
+  "teamId": "rhinos",
+  "number": 1,
+  "cost": 1,
+  "mainPosition": "2B",
+  "subPositions": [
+   "SS",
+   "3B"
+  ],
+  "traits": [
+   "slugger",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 39,
+   "power": 76,
+   "eye": 58,
+   "speed": 46,
+   "fielding": 48,
+   "arm": 54
+  }
+ },
+ {
+  "id": "rhinos-06",
+  "name": "기영재",
+  "teamId": "rhinos",
+  "number": 54,
+  "cost": 2,
+  "mainPosition": "3B",
+  "subPositions": [],
+  "traits": [
+   "slugger"
+  ],
+  "stats": {
+   "contact": 44,
+   "power": 79,
+   "eye": 48,
+   "speed": 49,
+   "fielding": 52,
+   "arm": 51
+  }
+ },
+ {
+  "id": "rhinos-07",
+  "name": "남재현",
+  "teamId": "rhinos",
+  "number": 7,
+  "cost": 2,
+  "mainPosition": "CF",
+  "subPositions": [],
+  "traits": [
+   "slugger"
+  ],
+  "stats": {
+   "contact": 37,
+   "power": 76,
+   "eye": 55,
+   "speed": 60,
+   "fielding": 64,
+   "arm": 54
+  }
+ },
+ {
+  "id": "rhinos-08",
+  "name": "임성민",
+  "teamId": "rhinos",
+  "number": 66,
+  "cost": 2,
+  "mainPosition": "1B",
+  "subPositions": [
+   "LF",
+   "3B"
+  ],
+  "traits": [
+   "clutch"
+  ],
+  "stats": {
+   "contact": 51,
+   "power": 72,
+   "eye": 53,
+   "speed": 48,
+   "fielding": 47,
+   "arm": 59
+  }
+ },
+ {
+  "id": "rhinos-09",
+  "name": "설시현",
+  "teamId": "rhinos",
+  "number": 63,
+  "cost": 2,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "slugger"
+  ],
+  "stats": {
+   "contact": 48,
+   "power": 80,
+   "eye": 58,
+   "speed": 41,
+   "fielding": 61,
+   "arm": 68
+  }
+ },
+ {
+  "id": "rhinos-10",
+  "name": "변유찬",
+  "teamId": "rhinos",
+  "number": 25,
+  "cost": 3,
+  "mainPosition": "LF",
+  "subPositions": [
+   "RF"
+  ],
+  "traits": [
+   "slugger",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 50,
+   "power": 90,
+   "eye": 70,
+   "speed": 62,
+   "fielding": 64,
+   "arm": 68
+  }
+ },
+ {
+  "id": "rhinos-11",
+  "name": "박로운",
+  "teamId": "rhinos",
+  "number": 75,
+  "cost": 3,
+  "mainPosition": "SS",
+  "subPositions": [],
+  "traits": [
+   "slugger",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 55,
+   "power": 83,
+   "eye": 60,
+   "speed": 57,
+   "fielding": 62,
+   "arm": 72
+  }
+ },
+ {
+  "id": "rhinos-12",
+  "name": "남시우",
+  "teamId": "rhinos",
+  "number": 94,
+  "cost": 3,
+  "mainPosition": "LF",
+  "subPositions": [
+   "CF",
+   "RF"
+  ],
+  "traits": [
+   "slugger",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 60,
+   "power": 81,
+   "eye": 66,
+   "speed": 68,
+   "fielding": 58,
+   "arm": 54
+  }
+ },
+ {
+  "id": "rhinos-13",
+  "name": "위재훈",
+  "teamId": "rhinos",
+  "number": 83,
+  "cost": 4,
+  "mainPosition": "1B",
+  "subPositions": [
+   "3B",
+   "RF"
+  ],
+  "traits": [
+   "slugger",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 60,
+   "power": 95,
+   "eye": 73,
+   "speed": 74,
+   "fielding": 54,
+   "arm": 60
+  },
+  "nickname": "녹색 탱크",
+  "description": "창원 그린 라이노스의 레전드. 펜스를 부술 듯한 타구 속도로 창원 팬을 열광시켰다."
+ },
+ {
+  "id": "rhinos-14",
+  "name": "문병철",
+  "teamId": "rhinos",
+  "number": 79,
+  "cost": 4,
+  "mainPosition": "RF",
+  "subPositions": [],
+  "traits": [
+   "slugger",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 71,
+   "power": 94,
+   "eye": 68,
+   "speed": 65,
+   "fielding": 67,
+   "arm": 80
+  },
+  "nickname": "돌격대장",
+  "description": "창원 그린 라이노스의 레전드. 매 타석 풀스윙. 2루타 시즌 최다 기록 보유자."
+ },
+ {
+  "id": "rhinos-15",
+  "name": "정동현",
+  "teamId": "rhinos",
+  "number": 47,
+  "cost": 5,
+  "mainPosition": "3B",
+  "subPositions": [
+   "SS",
+   "1B"
+  ],
+  "traits": [
+   "slugger",
+   "glove"
+  ],
+  "stats": {
+   "contact": 67,
+   "power": 94,
+   "eye": 74,
+   "speed": 73,
+   "fielding": 90,
+   "arm": 86
+  },
+  "nickname": "창원의 뿔",
+  "description": "그린 라이노스의 첫 우승을 이끈 3루수. 한 방이면 충분했다. 등번호 47번은 창원 그린 라이노스의 영구결번이다."
+ },
+ {
+  "id": "bears-01",
+  "name": "김시헌",
+  "teamId": "bears",
+  "number": 32,
+  "cost": 1,
+  "mainPosition": "1B",
+  "subPositions": [
+   "LF",
+   "3B",
+   "RF"
+  ],
+  "traits": [
+   "eye"
+  ],
+  "stats": {
+   "contact": 44,
+   "power": 56,
+   "eye": 74,
+   "speed": 54,
+   "fielding": 46,
+   "arm": 44
+  }
+ },
+ {
+  "id": "bears-02",
+  "name": "박준서",
+  "teamId": "bears",
+  "number": 6,
+  "cost": 1,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "eye",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 54,
+   "power": 51,
+   "eye": 71,
+   "speed": 41,
+   "fielding": 46,
+   "arm": 59
+  }
+ },
+ {
+  "id": "bears-03",
+  "name": "마경민",
+  "teamId": "bears",
+  "number": 56,
+  "cost": 1,
+  "mainPosition": "CF",
+  "subPositions": [],
+  "traits": [
+   "speedster"
+  ],
+  "stats": {
+   "contact": 54,
+   "power": 45,
+   "eye": 44,
+   "speed": 82,
+   "fielding": 52,
+   "arm": 53
+  }
+ },
+ {
+  "id": "bears-04",
+  "name": "구하준",
+  "teamId": "bears",
+  "number": 19,
+  "cost": 1,
+  "mainPosition": "C",
+  "subPositions": [],
+  "traits": [
+   "eye"
+  ],
+  "stats": {
+   "contact": 50,
+   "power": 47,
+   "eye": 72,
+   "speed": 41,
+   "fielding": 51,
+   "arm": 53
+  }
+ },
+ {
+  "id": "bears-05",
+  "name": "심강민",
+  "teamId": "bears",
+  "number": 85,
+  "cost": 1,
+  "mainPosition": "SS",
+  "subPositions": [
+   "2B"
+  ],
+  "traits": [
+   "veteran"
+  ],
+  "stats": {
+   "contact": 51,
+   "power": 58,
+   "eye": 55,
+   "speed": 40,
+   "fielding": 63,
+   "arm": 46
+  }
+ },
+ {
+  "id": "bears-06",
+  "name": "진규현",
+  "teamId": "bears",
+  "number": 83,
+  "cost": 2,
+  "mainPosition": "LF",
+  "subPositions": [
+   "1B",
+   "RF",
+   "CF"
+  ],
+  "traits": [
+   "veteran",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 52,
+   "power": 69,
+   "eye": 60,
+   "speed": 48,
+   "fielding": 54,
+   "arm": 48
+  }
+ },
+ {
+  "id": "bears-07",
+  "name": "함석진",
+  "teamId": "bears",
+  "number": 3,
+  "cost": 2,
+  "mainPosition": "SS",
+  "subPositions": [],
+  "traits": [
+   "contactHitter",
+   "speedster"
+  ],
+  "stats": {
+   "contact": 83,
+   "power": 46,
+   "eye": 62,
+   "speed": 70,
+   "fielding": 63,
+   "arm": 61
+  }
+ },
+ {
+  "id": "bears-08",
+  "name": "백지원",
+  "teamId": "bears",
+  "number": 28,
+  "cost": 2,
+  "mainPosition": "2B",
+  "subPositions": [
+   "SS",
+   "3B"
+  ],
+  "traits": [
+   "glove"
+  ],
+  "stats": {
+   "contact": 47,
+   "power": 54,
+   "eye": 57,
+   "speed": 50,
+   "fielding": 86,
+   "arm": 69
+  }
+ },
+ {
+  "id": "bears-09",
+  "name": "신승민",
+  "teamId": "bears",
+  "number": 50,
+  "cost": 2,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 44,
+   "control": 78,
+   "break": 56,
+   "stamina": 50,
+   "fielding": 57
+  }
+ },
+ {
+  "id": "bears-10",
+  "name": "임현우",
+  "teamId": "bears",
+  "number": 1,
+  "cost": 3,
+  "mainPosition": "RF",
+  "subPositions": [
+   "LF"
+  ],
+  "traits": [
+   "clutch",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 69,
+   "power": 86,
+   "eye": 59,
+   "speed": 52,
+   "fielding": 67,
+   "arm": 75
+  }
+ },
+ {
+  "id": "bears-11",
+  "name": "도상현",
+  "teamId": "bears",
+  "number": 91,
+  "cost": 3,
+  "mainPosition": "3B",
+  "subPositions": [
+   "1B",
+   "2B"
+  ],
+  "traits": [
+   "slugger",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 60,
+   "power": 90,
+   "eye": 65,
+   "speed": 52,
+   "fielding": 66,
+   "arm": 58
+  }
+ },
+ {
+  "id": "bears-12",
+  "name": "석형준",
+  "teamId": "bears",
+  "number": 15,
+  "cost": 3,
+  "mainPosition": "3B",
+  "subPositions": [
+   "2B"
+  ],
+  "traits": [
+   "clutch",
+   "glove"
+  ],
+  "stats": {
+   "contact": 71,
+   "power": 66,
+   "eye": 69,
+   "speed": 63,
+   "fielding": 64,
+   "arm": 78
+  }
+ },
+ {
+  "id": "bears-13",
+  "name": "길세훈",
+  "teamId": "bears",
+  "number": 71,
+  "cost": 4,
+  "mainPosition": "RF",
+  "subPositions": [
+   "1B",
+   "LF"
+  ],
+  "traits": [
+   "contactHitter",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 90,
+   "power": 81,
+   "eye": 63,
+   "speed": 65,
+   "fielding": 71,
+   "arm": 67
+  },
+  "nickname": "천둥 손",
+  "description": "고양 썬더 베어스의 레전드. 투타 모두 리그 정상급. 고양 야구의 균형추."
+ },
+ {
+  "id": "bears-14",
+  "name": "공은호",
+  "teamId": "bears",
+  "number": 29,
+  "cost": 4,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "workhorse",
+   "groundball"
+  ],
+  "stats": {
+   "stuff": 61,
+   "control": 65,
+   "break": 71,
+   "stamina": 90,
+   "fielding": 59
+  },
+  "nickname": "곰의 심장",
+  "description": "고양 썬더 베어스의 레전드. 2아웃 이후 타율 0.380. 위기에 강한 남자."
+ },
+ {
+  "id": "bears-15",
+  "name": "지정훈",
+  "teamId": "bears",
+  "number": 57,
+  "cost": 5,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control",
+   "fireballer"
+  ],
+  "stats": {
+   "stuff": 84,
+   "control": 95,
+   "break": 70,
+   "stamina": 63,
+   "fielding": 59
+  },
+  "nickname": "벼락",
+  "description": "고양 썬더 베어스 마운드의 상징. 완투승 41회의 철완. 등번호 57번은 고양 썬더 베어스의 영구결번이다."
+ },
+ {
+  "id": "sharks-01",
+  "name": "박남규",
+  "teamId": "sharks",
+  "number": 58,
+  "cost": 1,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 48,
+   "control": 60,
+   "break": 40,
+   "stamina": 54,
+   "fielding": 52
+  }
+ },
+ {
+  "id": "sharks-02",
+  "name": "류시현",
+  "teamId": "sharks",
+  "number": 83,
+  "cost": 1,
+  "mainPosition": "3B",
+  "subPositions": [
+   "SS",
+   "1B"
+  ],
+  "traits": [
+   "slugger",
+   "glove"
+  ],
+  "stats": {
+   "contact": 38,
+   "power": 80,
+   "eye": 49,
+   "speed": 41,
+   "fielding": 57,
+   "arm": 53
+  }
+ },
+ {
+  "id": "sharks-03",
+  "name": "임경민",
+  "teamId": "sharks",
+  "number": 95,
+  "cost": 1,
+  "mainPosition": "CF",
+  "subPositions": [
+   "RF"
+  ],
+  "traits": [
+   "glove"
+  ],
+  "stats": {
+   "contact": 47,
+   "power": 48,
+   "eye": 40,
+   "speed": 63,
+   "fielding": 82,
+   "arm": 58
+  }
+ },
+ {
+  "id": "sharks-04",
+  "name": "마승우",
+  "teamId": "sharks",
+  "number": 60,
+  "cost": 1,
+  "mainPosition": "LF",
+  "subPositions": [
+   "CF",
+   "1B"
+  ],
+  "traits": [
+   "contactHitter",
+   "slugger"
+  ],
+  "stats": {
+   "contact": 74,
+   "power": 66,
+   "eye": 43,
+   "speed": 52,
+   "fielding": 53,
+   "arm": 52
+  }
+ },
+ {
+  "id": "sharks-05",
+  "name": "여시헌",
+  "teamId": "sharks",
+  "number": 94,
+  "cost": 1,
+  "mainPosition": "CF",
+  "subPositions": [
+   "LF"
+  ],
+  "traits": [
+   "contactHitter",
+   "glove"
+  ],
+  "stats": {
+   "contact": 66,
+   "power": 38,
+   "eye": 49,
+   "speed": 50,
+   "fielding": 70,
+   "arm": 47
+  }
+ },
+ {
+  "id": "sharks-06",
+  "name": "홍태경",
+  "teamId": "sharks",
+  "number": 33,
+  "cost": 2,
+  "mainPosition": "C",
+  "subPositions": [
+   "1B"
+  ],
+  "traits": [
+   "veteran"
+  ],
+  "stats": {
+   "contact": 64,
+   "power": 61,
+   "eye": 53,
+   "speed": 33,
+   "fielding": 63,
+   "arm": 61
+  }
+ },
+ {
+  "id": "sharks-07",
+  "name": "고준우",
+  "teamId": "sharks",
+  "number": 68,
+  "cost": 2,
+  "mainPosition": "1B",
+  "subPositions": [
+   "LF",
+   "3B"
+  ],
+  "traits": [
+   "clutch"
+  ],
+  "stats": {
+   "contact": 70,
+   "power": 69,
+   "eye": 57,
+   "speed": 49,
+   "fielding": 51,
+   "arm": 45
+  }
+ },
+ {
+  "id": "sharks-08",
+  "name": "표지후",
+  "teamId": "sharks",
+  "number": 28,
+  "cost": 2,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "groundball"
+  ],
+  "stats": {
+   "stuff": 54,
+   "control": 58,
+   "break": 62,
+   "stamina": 57,
+   "fielding": 60
+  }
+ },
+ {
+  "id": "sharks-09",
+  "name": "석진우",
+  "teamId": "sharks",
+  "number": 6,
+  "cost": 2,
+  "mainPosition": "2B",
+  "subPositions": [
+   "3B",
+   "SS"
+  ],
+  "traits": [
+   "speedster"
+  ],
+  "stats": {
+   "contact": 48,
+   "power": 41,
+   "eye": 52,
+   "speed": 76,
+   "fielding": 64,
+   "arm": 48
+  }
+ },
+ {
+  "id": "sharks-10",
+  "name": "김승현",
+  "teamId": "sharks",
+  "number": 64,
+  "cost": 3,
+  "mainPosition": "2B",
+  "subPositions": [],
+  "traits": [
+   "contactHitter",
+   "speedster"
+  ],
+  "stats": {
+   "contact": 86,
+   "power": 43,
+   "eye": 68,
+   "speed": 77,
+   "fielding": 59,
+   "arm": 60
+  }
+ },
+ {
+  "id": "sharks-11",
+  "name": "하석진",
+  "teamId": "sharks",
+  "number": 10,
+  "cost": 3,
+  "mainPosition": "SS",
+  "subPositions": [
+   "3B",
+   "2B"
+  ],
+  "traits": [
+   "contactHitter",
+   "glove"
+  ],
+  "stats": {
+   "contact": 70,
+   "power": 48,
+   "eye": 52,
+   "speed": 58,
+   "fielding": 82,
+   "arm": 72
+  }
+ },
+ {
+  "id": "sharks-12",
+  "name": "송우진",
+  "teamId": "sharks",
+  "number": 20,
+  "cost": 3,
+  "mainPosition": "P",
+  "subPositions": [],
+  "traits": [
+   "control"
+  ],
+  "stats": {
+   "stuff": 60,
+   "control": 78,
+   "break": 63,
+   "stamina": 56,
+   "fielding": 40
+  }
+ },
+ {
+  "id": "sharks-13",
+  "name": "홍서진",
+  "teamId": "sharks",
+  "number": 54,
+  "cost": 4,
+  "mainPosition": "RF",
+  "subPositions": [
+   "CF",
+   "1B",
+   "LF"
+  ],
+  "traits": [
+   "contactHitter",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 84,
+   "power": 64,
+   "eye": 68,
+   "speed": 60,
+   "fielding": 63,
+   "arm": 83
+  },
+  "nickname": "백상아리",
+  "description": "울산 화이트 샤크스의 레전드. 통산 타율 0.331. 울산 타선의 날카로운 이빨."
+ },
+ {
+  "id": "sharks-14",
+  "name": "장창민",
+  "teamId": "sharks",
+  "number": 26,
+  "cost": 4,
+  "mainPosition": "SS",
+  "subPositions": [
+   "2B",
+   "3B"
+  ],
+  "traits": [
+   "contactHitter",
+   "veteran"
+  ],
+  "stats": {
+   "contact": 90,
+   "power": 59,
+   "eye": 80,
+   "speed": 68,
+   "fielding": 78,
+   "arm": 74
+  },
+  "nickname": "연결고리",
+  "description": "울산 화이트 샤크스의 레전드. 득점권에서 꼭 한 번 이어 주던 2번 타자."
+ },
+ {
+  "id": "sharks-15",
+  "name": "최재원",
+  "teamId": "sharks",
+  "number": 35,
+  "cost": 5,
+  "mainPosition": "RF",
+  "subPositions": [
+   "1B",
+   "LF"
+  ],
+  "traits": [
+   "contactHitter",
+   "clutch"
+  ],
+  "stats": {
+   "contact": 94,
+   "power": 84,
+   "eye": 72,
+   "speed": 81,
+   "fielding": 73,
+   "arm": 82
+  },
+  "nickname": "바다의 포식자",
+  "description": "화이트 샤크스 최초의 영구결번. 컨택의 교과서. 등번호 35번은 울산 화이트 샤크스의 영구결번이다."
+ }
+]

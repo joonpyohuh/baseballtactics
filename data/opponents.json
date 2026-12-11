@@ -1,0 +1,195 @@
+{
+  "stages": [
+    {
+      "stage": 1,
+      "costWeights": [
+        100,
+        0,
+        0,
+        0,
+        0
+      ],
+      "star2": 0.0,
+      "star3": 0.0,
+      "core": [
+        1,
+        2
+      ],
+      "second": [
+        0,
+        1
+      ],
+      "talent": 0.5,
+      "handicap": -12
+    },
+    {
+      "stage": 2,
+      "costWeights": [
+        72,
+        26,
+        2,
+        0,
+        0
+      ],
+      "star2": 0.1,
+      "star3": 0.0,
+      "core": [
+        2,
+        4
+      ],
+      "second": [
+        1,
+        2
+      ],
+      "talent": 0.8,
+      "handicap": -5
+    },
+    {
+      "stage": 3,
+      "costWeights": [
+        32,
+        45,
+        21,
+        2,
+        0
+      ],
+      "star2": 0.28,
+      "star3": 0.02,
+      "core": [
+        3,
+        5
+      ],
+      "second": [
+        2,
+        3
+      ],
+      "talent": 1,
+      "handicap": 0
+    },
+    {
+      "stage": 4,
+      "costWeights": [
+        12,
+        32,
+        38,
+        16,
+        2
+      ],
+      "star2": 0.42,
+      "star3": 0.05,
+      "core": [
+        4,
+        6
+      ],
+      "second": [
+        2,
+        3
+      ],
+      "talent": 1,
+      "handicap": 0
+    },
+    {
+      "stage": 5,
+      "costWeights": [
+        4,
+        16,
+        37,
+        33,
+        10
+      ],
+      "star2": 0.52,
+      "star3": 0.09,
+      "core": [
+        5,
+        7
+      ],
+      "second": [
+        2,
+        2
+      ],
+      "talent": 1,
+      "handicap": 0
+    }
+  ],
+  "roundRamp": {
+    "star2": 0.03,
+    "costShift": 0.04
+  },
+  "lowCostStar3Boost": 3,
+  "archetypes": [
+    {
+      "id": "pure-dragons",
+      "label": "순혈 장타덱",
+      "core": "dragons",
+      "minStage": 1
+    },
+    {
+      "id": "pitching-phoenix",
+      "label": "투수 중심덱",
+      "core": "phoenix",
+      "second": "giants",
+      "minStage": 1,
+      "acePitcher": true
+    },
+    {
+      "id": "clutch-panthers",
+      "label": "후반 역전덱",
+      "core": "panthers",
+      "minStage": 1
+    },
+    {
+      "id": "speed-foxes",
+      "label": "주루덱",
+      "core": "foxes",
+      "second": "sharks",
+      "minStage": 1
+    },
+    {
+      "id": "wall-giants",
+      "label": "철벽 수비덱",
+      "core": "giants",
+      "second": "phoenix",
+      "minStage": 1
+    },
+    {
+      "id": "eye-wolves",
+      "label": "출루덱",
+      "core": "wolves",
+      "minStage": 1
+    },
+    {
+      "id": "wave-whales",
+      "label": "연타덱",
+      "core": "whales",
+      "second": "sharks",
+      "minStage": 1
+    },
+    {
+      "id": "power-rhinos",
+      "label": "파워덱",
+      "core": "rhinos",
+      "second": "dragons",
+      "minStage": 1
+    },
+    {
+      "id": "balance-bears",
+      "label": "밸런스덱",
+      "core": "bears",
+      "minStage": 1
+    },
+    {
+      "id": "contact-sharks",
+      "label": "컨택덱",
+      "core": "sharks",
+      "second": "whales",
+      "minStage": 1
+    },
+    {
+      "id": "allstar",
+      "label": "고코스트 올스타덱",
+      "core": null,
+      "minStage": 3,
+      "costShift": 0.5
+    }
+  ]
+}

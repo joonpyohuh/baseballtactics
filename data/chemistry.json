@@ -1,0 +1,1332 @@
+[
+ {
+  "teamId": "dragons",
+  "tiers": [
+   {
+    "count": 2,
+    "label": "소속 타자 파워 +5%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 5
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "label": "소속 타자 파워 +10%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 10
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "label": "파워 +15%, 장타·홈런 가중치 증가",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 15
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HR",
+      "pct": 10
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "2B",
+      "pct": 10
+     }
+    ]
+   },
+   {
+    "count": 8,
+    "label": "홈런 후 다음 타자 파워 +15%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 15
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HR",
+      "pct": 14
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "2B",
+      "pct": 10
+     },
+     {
+      "kind": "afterHR",
+      "pct": 15,
+      "batters": 1
+     }
+    ]
+   },
+   {
+    "count": 10,
+    "label": "왕조의 각성: 전 타자 파워, 홈런 후 3타자 강화",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 16
+     },
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "power",
+      "pct": 3
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HR",
+      "pct": 22
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "2B",
+      "pct": 15
+     },
+     {
+      "kind": "afterHR",
+      "pct": 25,
+      "batters": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "teamId": "panthers",
+  "tiers": [
+   {
+    "count": 2,
+    "label": "득점권 소속 타자 안타 +10%",
+    "effects": [
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HIT",
+      "pct": 10,
+      "when": "risp"
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "label": "득점권 안타 +15%, 컨택 +5%",
+    "effects": [
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HIT",
+      "pct": 15,
+      "when": "risp"
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 5
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "label": "3회 안타 +10%, 열세 시 전 타자 안타 +10%",
+    "effects": [
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HIT",
+      "pct": 15,
+      "when": "risp"
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HIT",
+      "pct": 10,
+      "when": "late"
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 5
+     },
+     {
+      "kind": "comeback",
+      "pct": 10
+     }
+    ]
+   },
+   {
+    "count": 8,
+    "label": "3회 전 타자 홈런 +10%, 역전 본능 +15%",
+    "effects": [
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HIT",
+      "pct": 20,
+      "when": "risp"
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HIT",
+      "pct": 15,
+      "when": "late"
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "HR",
+      "pct": 10,
+      "when": "late"
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 6
+     },
+     {
+      "kind": "comeback",
+      "pct": 15
+     }
+    ]
+   },
+   {
+    "count": 10,
+    "label": "붉은 각성: 득점권·3회 전 타자 안타 +20%, 역전 +25%",
+    "effects": [
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "HIT",
+      "pct": 20,
+      "when": "risp"
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "HIT",
+      "pct": 20,
+      "when": "late"
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "HR",
+      "pct": 15,
+      "when": "late"
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 8
+     },
+     {
+      "kind": "comeback",
+      "pct": 25
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "teamId": "whales",
+  "tiers": [
+   {
+    "count": 2,
+    "label": "소속 타자 컨택 +4%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 4
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "label": "연속 안타마다 컨택 +4% (최대 12%)",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 6
+     },
+     {
+      "kind": "hitChain",
+      "pct": 4,
+      "max": 12
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "label": "연속 안타 +6%씩, 주자 있을 때 안타 +6%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 8
+     },
+     {
+      "kind": "hitChain",
+      "pct": 6,
+      "max": 18
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HIT",
+      "pct": 6,
+      "when": "runnersOn"
+     }
+    ]
+   },
+   {
+    "count": 8,
+    "label": "연속 안타 +8%씩, 추가 진루 +10%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 10
+     },
+     {
+      "kind": "hitChain",
+      "pct": 8,
+      "max": 24
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HIT",
+      "pct": 10,
+      "when": "runnersOn"
+     },
+     {
+      "kind": "advance",
+      "pct": 10
+     }
+    ]
+   },
+   {
+    "count": 10,
+    "label": "해일: 전 타자 컨택, 연속 안타 최대 40%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "contact",
+      "pct": 8
+     },
+     {
+      "kind": "hitChain",
+      "pct": 10,
+      "max": 40
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "HIT",
+      "pct": 15,
+      "when": "runnersOn"
+     },
+     {
+      "kind": "advance",
+      "pct": 15
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "teamId": "phoenix",
+  "tiers": [
+   {
+    "count": 2,
+    "label": "소속 투수 구위 +6%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "memberPitcher",
+      "stat": "stuff",
+      "pct": 6
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "label": "구위 +10%, 탈삼진 +12%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "memberPitcher",
+      "stat": "stuff",
+      "pct": 10
+     },
+     {
+      "kind": "allow",
+      "outcome": "K",
+      "pct": 12
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "label": "삼진마다 구위 +3% 누적 (최대 15%)",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "memberPitcher",
+      "stat": "stuff",
+      "pct": 12
+     },
+     {
+      "kind": "allow",
+      "outcome": "K",
+      "pct": 18
+     },
+     {
+      "kind": "kStack",
+      "pct": 3,
+      "max": 15
+     }
+    ]
+   },
+   {
+    "count": 8,
+    "label": "피로 페널티 -50%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "memberPitcher",
+      "stat": "stuff",
+      "pct": 14
+     },
+     {
+      "kind": "allow",
+      "outcome": "K",
+      "pct": 22
+     },
+     {
+      "kind": "kStack",
+      "pct": 4,
+      "max": 20
+     },
+     {
+      "kind": "fatigue",
+      "pct": 50
+     }
+    ]
+   },
+   {
+    "count": 10,
+    "label": "불사조: 구위·제구 유지, 피로 없음",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "memberPitcher",
+      "stat": "stuff",
+      "pct": 18
+     },
+     {
+      "kind": "stat",
+      "who": "memberPitcher",
+      "stat": "control",
+      "pct": 12
+     },
+     {
+      "kind": "allow",
+      "outcome": "K",
+      "pct": 30
+     },
+     {
+      "kind": "kStack",
+      "pct": 5,
+      "max": 25
+     },
+     {
+      "kind": "fatigue",
+      "pct": 100
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "teamId": "giants",
+  "tiers": [
+   {
+    "count": 2,
+    "label": "팀 수비력 +5%, 피안타 -3%",
+    "effects": [
+     {
+      "kind": "defense",
+      "pct": 5
+     },
+     {
+      "kind": "allow",
+      "outcome": "HIT",
+      "pct": -3
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "label": "수비력 +10%, 피안타 -5%, 실책 -30%",
+    "effects": [
+     {
+      "kind": "defense",
+      "pct": 10
+     },
+     {
+      "kind": "allow",
+      "outcome": "E",
+      "pct": -30
+     },
+     {
+      "kind": "allow",
+      "outcome": "HIT",
+      "pct": -5
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "label": "수비력 +14%, 피안타 -8%, 2루타 허용 -10%",
+    "effects": [
+     {
+      "kind": "defense",
+      "pct": 14
+     },
+     {
+      "kind": "allow",
+      "outcome": "E",
+      "pct": -50
+     },
+     {
+      "kind": "allow",
+      "outcome": "2B",
+      "pct": -10
+     },
+     {
+      "kind": "allow",
+      "outcome": "HIT",
+      "pct": -8
+     }
+    ]
+   },
+   {
+    "count": 8,
+    "label": "피안타 -12%, 실책 -60%",
+    "effects": [
+     {
+      "kind": "defense",
+      "pct": 18
+     },
+     {
+      "kind": "allow",
+      "outcome": "HIT",
+      "pct": -12
+     },
+     {
+      "kind": "allow",
+      "outcome": "E",
+      "pct": -60
+     },
+     {
+      "kind": "allow",
+      "outcome": "2B",
+      "pct": -15
+     }
+    ]
+   },
+   {
+    "count": 10,
+    "label": "강철 요새: 피안타 -18%, 피홈런 -15%",
+    "effects": [
+     {
+      "kind": "defense",
+      "pct": 24
+     },
+     {
+      "kind": "allow",
+      "outcome": "HIT",
+      "pct": -18
+     },
+     {
+      "kind": "allow",
+      "outcome": "E",
+      "pct": -80
+     },
+     {
+      "kind": "allow",
+      "outcome": "HR",
+      "pct": -15
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "teamId": "wolves",
+  "tiers": [
+   {
+    "count": 2,
+    "label": "소속 타자 선구안 +6%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "eye",
+      "pct": 6
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "label": "선구안 +10%, 볼넷 +15%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "eye",
+      "pct": 10
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "BB",
+      "pct": 15
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "label": "볼넷 +25%, 투수 볼넷 허용 -15%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "eye",
+      "pct": 14
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "BB",
+      "pct": 25
+     },
+     {
+      "kind": "allow",
+      "outcome": "BB",
+      "pct": -15
+     }
+    ]
+   },
+   {
+    "count": 8,
+    "label": "전 타자 선구안 +8%, 삼진 -10%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "eye",
+      "pct": 8
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "eye",
+      "pct": 8
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "BB",
+      "pct": 30
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "K",
+      "pct": -10
+     },
+     {
+      "kind": "allow",
+      "outcome": "BB",
+      "pct": -20
+     }
+    ]
+   },
+   {
+    "count": 10,
+    "label": "밤의 군주: 전 타자 볼넷 +30%, 삼진 -15%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "eye",
+      "pct": 14
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "BB",
+      "pct": 30
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "K",
+      "pct": -15
+     },
+     {
+      "kind": "allow",
+      "outcome": "BB",
+      "pct": -30
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "teamId": "foxes",
+  "tiers": [
+   {
+    "count": 2,
+    "label": "소속 타자 주루 +8%, 도루 +10%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "speed",
+      "pct": 8
+     },
+     {
+      "kind": "steal",
+      "pct": 10
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "label": "주루 +12%, 추가 진루 +10%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "speed",
+      "pct": 12
+     },
+     {
+      "kind": "steal",
+      "pct": 20
+     },
+     {
+      "kind": "advance",
+      "pct": 10
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "label": "단타를 2루타로 8%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "speed",
+      "pct": 16
+     },
+     {
+      "kind": "steal",
+      "pct": 30
+     },
+     {
+      "kind": "advance",
+      "pct": 20
+     },
+     {
+      "kind": "stretch",
+      "pct": 8
+     }
+    ]
+   },
+   {
+    "count": 8,
+    "label": "전 타자 주루 +8%, 상대 실책 유발 +40%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "speed",
+      "pct": 8
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "speed",
+      "pct": 8
+     },
+     {
+      "kind": "steal",
+      "pct": 40
+     },
+     {
+      "kind": "advance",
+      "pct": 30
+     },
+     {
+      "kind": "stretch",
+      "pct": 12
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "E",
+      "pct": 40
+     }
+    ]
+   },
+   {
+    "count": 10,
+    "label": "폭풍: 추가 진루 +45%, 단타→2루타 20%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "speed",
+      "pct": 15
+     },
+     {
+      "kind": "steal",
+      "pct": 55
+     },
+     {
+      "kind": "advance",
+      "pct": 45
+     },
+     {
+      "kind": "stretch",
+      "pct": 20
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "E",
+      "pct": 60
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "teamId": "rhinos",
+  "tiers": [
+   {
+    "count": 2,
+    "label": "파워 +4%, 2루타 +8%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 4
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "2B",
+      "pct": 8
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "label": "2루타 +15%, 3루타 +10%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 8
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "2B",
+      "pct": 15
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "3B",
+      "pct": 10
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "label": "상대 수비 보너스 20% 관통",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 12
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "2B",
+      "pct": 20
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HR",
+      "pct": 10
+     },
+     {
+      "kind": "pierce",
+      "pct": 20
+     }
+    ]
+   },
+   {
+    "count": 8,
+    "label": "관통 35%, 땅볼 -10%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 15
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "2B",
+      "pct": 25
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HR",
+      "pct": 15
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "GO",
+      "pct": -10
+     },
+     {
+      "kind": "pierce",
+      "pct": 35
+     }
+    ]
+   },
+   {
+    "count": 10,
+    "label": "돌진: 전 타자 파워, 관통 60%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "power",
+      "pct": 8
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 10
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "2B",
+      "pct": 30
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "HR",
+      "pct": 20
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "GO",
+      "pct": -15
+     },
+     {
+      "kind": "pierce",
+      "pct": 60
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "teamId": "bears",
+  "tiers": [
+   {
+    "count": 2,
+    "label": "컨택·파워 +3%, 소속 투수 제구 +4%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 3
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 3
+     },
+     {
+      "kind": "stat",
+      "who": "memberPitcher",
+      "stat": "control",
+      "pct": 4
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "label": "전 타자 컨택 +3%, 투수 구위·제구",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "contact",
+      "pct": 3
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 5
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "power",
+      "pct": 5
+     },
+     {
+      "kind": "stat",
+      "who": "pitcher",
+      "stat": "control",
+      "pct": 5
+     },
+     {
+      "kind": "stat",
+      "who": "pitcher",
+      "stat": "stuff",
+      "pct": 3
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "label": "전 타자 컨택·파워 +6%, 2아웃 안타 +12%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "contact",
+      "pct": 6
+     },
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "power",
+      "pct": 6
+     },
+     {
+      "kind": "stat",
+      "who": "pitcher",
+      "stat": "stuff",
+      "pct": 8
+     },
+     {
+      "kind": "stat",
+      "who": "pitcher",
+      "stat": "control",
+      "pct": 8
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "HIT",
+      "pct": 12,
+      "when": "twoOuts"
+     }
+    ]
+   },
+   {
+    "count": 8,
+    "label": "전 타자 컨택·파워 +8%, 투수 +10%, 피로 -30%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "contact",
+      "pct": 8
+     },
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "power",
+      "pct": 8
+     },
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "eye",
+      "pct": 6
+     },
+     {
+      "kind": "stat",
+      "who": "pitcher",
+      "stat": "stuff",
+      "pct": 10
+     },
+     {
+      "kind": "stat",
+      "who": "pitcher",
+      "stat": "control",
+      "pct": 10
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "HIT",
+      "pct": 16,
+      "when": "twoOuts"
+     },
+     {
+      "kind": "fatigue",
+      "pct": 30
+     }
+    ]
+   },
+   {
+    "count": 10,
+    "label": "천둥: 투타 모두 +14~15%, 수비 +6%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "contact",
+      "pct": 14
+     },
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "power",
+      "pct": 14
+     },
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "eye",
+      "pct": 14
+     },
+     {
+      "kind": "stat",
+      "who": "pitcher",
+      "stat": "stuff",
+      "pct": 15
+     },
+     {
+      "kind": "stat",
+      "who": "pitcher",
+      "stat": "control",
+      "pct": 15
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "HIT",
+      "pct": 20,
+      "when": "twoOuts"
+     },
+     {
+      "kind": "fatigue",
+      "pct": 60
+     },
+     {
+      "kind": "defense",
+      "pct": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "teamId": "sharks",
+  "tiers": [
+   {
+    "count": 2,
+    "label": "소속 타자 컨택 +6%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 6
+     }
+    ]
+   },
+   {
+    "count": 4,
+    "label": "컨택 +10%, 단타 +10%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 10
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "1B",
+      "pct": 10
+     }
+    ]
+   },
+   {
+    "count": 6,
+    "label": "단타 +15%, 삼진 -10%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 14
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "1B",
+      "pct": 15
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "K",
+      "pct": -10
+     }
+    ]
+   },
+   {
+    "count": 8,
+    "label": "전 타자 컨택 +6%, 주자 있을 때 안타 +10%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "contact",
+      "pct": 6
+     },
+     {
+      "kind": "stat",
+      "who": "members",
+      "stat": "contact",
+      "pct": 8
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "1B",
+      "pct": 20
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "K",
+      "pct": -15
+     },
+     {
+      "kind": "outcome",
+      "who": "members",
+      "outcome": "HIT",
+      "pct": 10,
+      "when": "runnersOn"
+     }
+    ]
+   },
+   {
+    "count": 10,
+    "label": "포식: 전 타자 컨택 +12%, 삼진 -20%",
+    "effects": [
+     {
+      "kind": "stat",
+      "who": "allBatters",
+      "stat": "contact",
+      "pct": 12
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "1B",
+      "pct": 20
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "K",
+      "pct": -20
+     },
+     {
+      "kind": "outcome",
+      "who": "allBatters",
+      "outcome": "HIT",
+      "pct": 15,
+      "when": "runnersOn"
+     }
+    ]
+   }
+  ]
+ }
+]

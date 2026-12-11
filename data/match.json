@@ -1,0 +1,92 @@
+{
+  "innings": 3,
+  "baseWeights": {
+    "K": 1900,
+    "BB": 820,
+    "GO": 2800,
+    "FO": 1400,
+    "1B": 1900,
+    "2B": 600,
+    "3B": 110,
+    "HR": 330,
+    "E": 110
+  },
+  "probFloor": {
+    "K": 0.05,
+    "BB": 0.02,
+    "GO": 0.12,
+    "FO": 0.06,
+    "1B": 0.06,
+    "2B": 0.01,
+    "3B": 0.002,
+    "HR": 0.004,
+    "E": 0.002
+  },
+  "probCap": {
+    "K": 0.4,
+    "BB": 0.2,
+    "GO": 0.42,
+    "FO": 0.28,
+    "1B": 0.3,
+    "2B": 0.12,
+    "3B": 0.04,
+    "HR": 0.11,
+    "E": 0.04
+  },
+  "sensitivity": {
+    "K": 0.9,
+    "BB": 0.9,
+    "1B": 0.75,
+    "2B": 0.8,
+    "3B": 0.8,
+    "HR": 1.15,
+    "E": 0.9,
+    "defense": 0.6
+  },
+  "positionFit": {
+    "main": 1.0,
+    "sub": 0.85,
+    "none": 0.5
+  },
+  "fatigue": {
+    "baseThreshold": 30,
+    "staminaFactor": 0.4,
+    "perPitch": 0.006,
+    "max": 0.3
+  },
+  "pitches": {
+    "K": [
+      4,
+      7
+    ],
+    "BB": [
+      5,
+      7
+    ],
+    "other": [
+      1,
+      6
+    ]
+  },
+  "advance": {
+    "singleFromSecondScore": 0.55,
+    "singleFromFirstToThird": 0.25,
+    "doubleFromFirstScore": 0.4,
+    "sacFly": 0.5,
+    "groundOutAdvance": 0.45,
+    "doublePlay": 0.14,
+    "speedWeight": 0.006,
+    "armWeight": 0.004
+  },
+  "steal": {
+    "minSpeed": 62,
+    "attemptBase": 0.1,
+    "attemptPerSpeed": 0.008,
+    "successBase": 0.62,
+    "speedWeight": 0.006,
+    "armWeight": 0.004,
+    "min": 0.3,
+    "max": 0.93
+  },
+  "safetyPAperHalf": 30
+}
