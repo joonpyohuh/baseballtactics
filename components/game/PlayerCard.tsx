@@ -3,6 +3,8 @@ import { memo, useState } from "react";
 import { getPlayer, getTeam, isPitcher } from "@/sim";
 import type { BatterStats, Cost, PitcherStats, Stars as StarCount, TeamId } from "@/sim";
 import { frameSrc, uniformSrc } from "@/lib/client/assets";
+import { useGame } from "@/store/gameStore";
+import { PixelFx } from "./PixelFx";
 
 /** Uniform image with an SVG fallback in team colours if the asset fails to load. */
 export function Uniform({ teamId, cost, className }: { teamId: TeamId; cost: Cost; className?: string }) {
@@ -70,17 +72,30 @@ interface Props {
 /** Frame-based card. Cost = frame + badge (from the asset). Stars = gold stars, top-right. */
 function PlayerCardImpl({ playerId, stars = 1, variant, reveal }: Props) {
   const p = getPlayer(playerId);
+  const still = useGame((s) => s.settings.reducedMotion);
+  const [revealed, setRevealed] = useState(false);
   const team = getTeam(p.teamId);
   const pitcher = isPitcher(p);
   const detail = variant === "detail";
   return (
-    <div className={`bt-card no-select ${p.cost >= 4 && reveal ? "anim-glow" : ""}`} style={{ ["--glow" as string]: p.cost === 5 ? "#ff4d5e" : "#f2b53a" }}>
+    <div className="bt-card no-select" style={{ ["--glow" as string]: p.cost === 5 ? "#ff4d5e" : "#f2b53a" }}>
       <div className="portrait" style={{ background: `radial-gradient(90% 70% at 50% 35%, ${team.primary}55, transparent 70%)` }}>
+        {p.cost >= 4 && (
+          // pixelfx sunburst behind the jersey: a breathing corona with glints winking along the rays
+          <PixelFx id={p.cost === 5 ? "retired-aura" : "legend-aura"} still={still}
+            className="pointer-events-none absolute left-1/2 top-[44%] aspect-square w-[150%] -translate-x-1/2 -translate-y-1/2 opacity-90" />
+        )}
         <Uniform teamId={p.teamId} cost={p.cost} className="absolute inset-0 h-full w-full object-contain p-[7%] pb-[4%]" />
+        {p.cost >= 4 && (
+          // a second, screen-blended pass over the jersey: light rolling across the fabric, glints on top
+          <PixelFx id={p.cost === 5 ? "retired-aura" : "legend-aura"} still={still}
+            className="pointer-events-none absolute left-1/2 top-[38%] aspect-square w-[125%] -translate-x-1/2 -translate-y-1/2 mix-blend-screen"
+            style={{ opacity: p.cost === 5 ? 0.42 : 0.34 }} />
+        )}
         {stars === 3 && <div className="absolute inset-0 rounded-[2px] shadow-[inset_0_0_0_1.5px_#ffd75a,inset_0_0_18px_rgba(255,215,90,0.35)]" />}
       </div>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={frameSrc(p.cost)} alt="" className={`frame ${p.cost === 5 ? "c5" : ""}`} draggable={false} />
+      <img src={frameSrc(p.cost)} alt="" className={`frame ${p.cost === 5 ? "c5" : ""} ${p.cost >= 4 && reveal ? "anim-glow" : ""}`} draggable={false} />
       {p.cost === 5 && (
         <div className="retired">
           <span className="num text-gold" style={{ fontSize: "max(8px, 8.5cqw)" }}>No.{p.number}</span>
@@ -111,6 +126,10 @@ function PlayerCardImpl({ playerId, stars = 1, variant, reveal }: Props) {
         </div>
       )}
       {reveal && p.cost >= 4 && <div className="sheen z-[4]" />}
+      {reveal && p.cost >= 4 && !revealed && !still && (
+        <PixelFx id={p.cost === 5 ? "retired-reveal" : "legend-reveal"} onDone={() => setRevealed(true)}
+          className="pointer-events-none absolute left-1/2 top-[18%] z-[5] aspect-[112/108] w-[150%] -translate-x-1/2" />
+      )}
     </div>
   );
 }

@@ -11,6 +11,7 @@ import { DesktopAside } from "./DesktopAside";
 import { PlayerDetailSheet } from "./sheets/PlayerDetailSheet";
 import { ChemSheet, OddsSheet, OpponentSheet, OrderSheet } from "./sheets/InfoSheets";
 import { ConfirmNewSheet, SettingsSheet, TutorialSheet } from "./sheets/MetaSheets";
+import { AccountSheet } from "./sheets/AccountSheet";
 
 function Sheets() {
   const sheet = useGame((s) => s.sheet);
@@ -25,6 +26,7 @@ function Sheets() {
     case "settings": return <SettingsSheet />;
     case "tutorial": return <TutorialSheet />;
     case "confirmNew": return <ConfirmNewSheet />;
+    case "account": return <AccountSheet mode={sheet.mode} />;
   }
 }
 
@@ -34,7 +36,8 @@ export default function GameRoot() {
   const screen = useGame((s) => s.screen);
   const phase = useGame((s) => s.game?.phase);
   const reduce = useGame((s) => s.settings.reducedMotion);
-  useEffect(() => { hydrate(); }, [hydrate]);
+  const initAccount = useGame((s) => s.initAccount);
+  useEffect(() => { hydrate(); void initAccount(); }, [hydrate, initAccount]);
 
   let body: React.ReactNode = null;
   if (!hydrated) body = <div className="flex-1" />;

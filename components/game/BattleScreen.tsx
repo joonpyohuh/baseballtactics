@@ -8,6 +8,8 @@ import { calloutSrc, type CalloutId } from "@/lib/client/assets";
 import { BASES, BASE_LIST, FIELDER_POS, HOME, fieldPoint, pct } from "@/lib/client/field";
 import { sfx, haptic } from "@/lib/client/audio";
 import { FieldSvg } from "./FieldSvg";
+import { PixelFx } from "./PixelFx";
+import type { FxId } from "@/lib/client/pixelfx";
 import { Uniform } from "./PlayerCard";
 
 const DUR: Record<string, number> = {
@@ -66,6 +68,8 @@ export function BattleScreen() {
   const [walkoffShown, setWalkoffShown] = useState<number | null>(null);
   const [hiddenChip, setHiddenChip] = useState<number | null>(null);
   const finished = useRef(false);
+  // pixelfx bursts live independently of event pacing so a 4x replay never cuts a firework short
+  const [bursts, setBursts] = useState<{ key: number; id: FxId; x: number; y: number }[]>([]);
 
   const units = useMemo(() => new Map([...game.units, ...game.opponent.units].map((u) => [u.instanceId, u])), [game.units, game.opponent.units]);
   const oppTeam = useMemo(() => OPPONENTS.archetypes.find((a) => a.id === game.opponent.archetype)?.core ?? (game.opponent.archetype.startsWith("mix-") ? (game.opponent.archetype.slice(4) as TeamId) : dominantTeam(game.opponent.units)), [game.opponent]);
@@ -104,12 +108,18 @@ export function BattleScreen() {
     if (last.t === "PA") {
       if (last.walkoff) timers.push(setTimeout(() => setWalkoffShown(id), Math.min(1000, d * 0.6)));
       timers.push(setTimeout(() => setHiddenCallout(id), last.walkoff ? 2200 : 1100));
+      const burstId: FxId | null = settings.reducedMotion ? null : last.result === "HR" ? "homerun-firework" : last.result === "3B" ? "triple-burst" : last.result === "2B" ? "double-burst" : null;
+      if (burstId) {
+        const land = fieldPoint(last.trajectory.x, Math.min(last.trajectory.y, 100));
+        const at = last.result === "HR" ? 0.28 : 0.66;
+        timers.push(setTimeout(() => setBursts((b) => [...b, { key: id, id: burstId, x: land.x, y: last.result === "HR" ? 24 : land.y }]), d * at));
+      }
       if (last.result === "HR") { sfx.homerun(); haptic(35); }
       else if (last.result === "K") sfx.strikeout();
       else if (["1B", "2B", "3B"].includes(last.result)) sfx.hit();
     } else timers.push(setTimeout(() => setHiddenCallout(id), 1100));
     return () => timers.forEach(clearTimeout);
-  }, [last, speed]);
+  }, [last, speed, settings.reducedMotion]);
 
   // --- end of match: final banner, then hand off to the result screen ---
   useEffect(() => {
@@ -254,6 +264,19 @@ export function BattleScreen() {
                 style={{ ...pct(r.pos), background: offColor, color: offColor === "#f2f4f8" || offColor === "#F5C518" || offColor === "#9ADCF2" || offColor === "#A9B4C6" ? "#0b1220" : "#fff", opacity: r.fade ? 0 : 1, transition: `left ${dur * 0.4}ms ease-in-out, top ${dur * 0.4}ms ease-in-out, opacity 300ms ${dur * 0.35}ms` }}>
                 <span className="num leading-none">{num}</span>
               </div>
+            );
+          })}
+          {bursts.map((b) => {
+            const big = b.id === "homerun-firework";
+            const w = big ? 72 : 30; // SVG units
+            const h = big ? w * (248 / 240) : w * (108 / 112);
+            const ox = big ? 120 / 240 : 56 / 112;
+            const oy = big ? 100 / 248 : 94 / 108;
+            const cx = big ? Math.max(30, Math.min(70, b.x)) : b.x;
+            return (
+              <PixelFx key={b.key} id={b.id} onDone={() => setBursts((all) => all.filter((x) => x.key !== b.key))}
+                className="pointer-events-none absolute"
+                style={{ left: `${cx - w * ox}%`, top: `${((b.y - h * oy) / 90) * 100}%`, width: `${w}%`, height: `${(h / 90) * 100}%` }} />
             );
           })}
           {/* callouts */}

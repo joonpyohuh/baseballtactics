@@ -5,6 +5,7 @@ import {
 } from "@/sim";
 import type { Command, GameEvent, GameState, MoveTarget, Slot } from "@/sim";
 import { haptic, setSoundEnabled, sfx } from "@/lib/client/audio";
+import { api, track, type Account } from "@/lib/client/account";
 
 const SAVE_KEY = "bt.save";
 const SETTINGS_KEY = "bt.settings";
@@ -18,6 +19,7 @@ export type Sheet =
   | { kind: "settings" }
   | { kind: "tutorial" }
   | { kind: "confirmNew" }
+  | { kind: "account"; mode: "login" | "signup" }
   | null;
 
 export interface Fx {
@@ -38,6 +40,11 @@ export interface Settings {
 }
 
 interface Store {
+  account: Account | null;
+  initAccount: () => Promise<void>;
+  login: (id: string, pw: string) => Promise<string | null>;
+  signup: (id: string, pw: string, confirm: string) => Promise<string | null>;
+  logout: () => Promise<void>;
   hydrated: boolean;
   screen: "MENU" | "GAME";
   game: GameState | null;
@@ -114,6 +121,20 @@ function locate(game: GameState, id: string): MoveTarget | null {
 }
 
 export const useGame = create<Store>((set, get) => ({
+  account: null,
+  initAccount: async () => {
+    try { set({ account: (await api.session()).user }); } catch { /* offline: guest play continues */ }
+  },
+  login: async (id, pw) => {
+    try { set({ account: (await api.login(id, pw)).user }); return null; } catch (e) { return (e as Error).message; }
+  },
+  signup: async (id, pw, confirm) => {
+    try { set({ account: (await api.signup(id, pw, confirm)).user }); return null; } catch (e) { return (e as Error).message; }
+  },
+  logout: async () => {
+    try { await api.logout(); } catch { /* ignore */ }
+    set({ account: null });
+  },
   hydrated: false,
   screen: "MENU",
   game: null,
@@ -152,6 +173,7 @@ export const useGame = create<Store>((set, get) => ({
     const seed = (crypto.getRandomValues(new Uint32Array(1))[0] ?? 1) >>> 0;
     const game = createGame(seed);
     persist(game);
+    track("season_start");
     set({ game, hasSave: true, screen: "GAME", selected: null, sheet: get().settings.tutorialSeen ? null : { kind: "tutorial" }, saveNotice: null });
   },
   continueGame: () => {
@@ -190,6 +212,13 @@ export const useGame = create<Store>((set, get) => ({
       }
     }
     handleEvents(r.events, get().pushFx);
+    for (const e of r.events) {
+      if (e.t === "MatchFinished") {
+        const top = computeChemistry(r.state.units, r.state.field).filter((c) => c.activeTier).map((c) => `${c.teamId}:${c.count}`).join(",");
+        track("match_end", { matchIndex: e.summary.matchIndex, outcome: e.summary.outcome, homeRuns: e.summary.homeRuns, hp: e.summary.hpAfter, chem: top });
+      }
+      if (e.t === "GameEnded") track("season_end", { victory: e.victory, matchIndex: r.state.matchIndex });
+    }
     return undefined;
   },
 

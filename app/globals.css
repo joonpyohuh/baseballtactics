@@ -249,8 +249,10 @@ img {
   100% { transform: scale(1.04); opacity: 0; }
 }
 @keyframes sheen {
-  from { transform: translateX(-120%) skewX(-18deg); }
-  to { transform: translateX(220%) skewX(-18deg); }
+  /* must end fully outside the card, or the band rests visibly on the right edge */
+  0% { transform: translateX(-120%) skewX(-18deg); opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateX(320%) skewX(-18deg); opacity: 0; }
 }
 @keyframes pulse-ring {
   0% { box-shadow: 0 0 0 0 rgb(232 50 63 / 0.55); }
