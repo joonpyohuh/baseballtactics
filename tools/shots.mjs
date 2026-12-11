@@ -1,6 +1,6 @@
 // Visual QA + flow smoke: node tools/shots.mjs [baseUrl] [width] [height]
 import { chromium } from "@playwright/test";
-const base = process.argv[2] ?? "http://localhost:3210";
+const base = process.argv[2] ?? "http://localhost:3212";
 const W = Number(process.argv[3] ?? 390), H = Number(process.argv[4] ?? 844);
 const out = (n) => `.harness/shot-${W}x${H}-${n}.png`;
 const browser = await chromium.launch();

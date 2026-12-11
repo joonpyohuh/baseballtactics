@@ -5,6 +5,7 @@ import { getPlayer } from "@/sim";
 import type { FitLevel, PlayerInstance } from "@/sim";
 import { COST_COLOR } from "@/lib/client/assets";
 import { StarRow, Uniform } from "./PlayerCard";
+import { useDragSource, useDrag } from "./drag";
 
 interface Props {
   inst: PlayerInstance;
@@ -14,21 +15,37 @@ interface Props {
   dimmed?: boolean;
   hint?: "good" | "warn" | null;
   merged?: boolean;
+  compact?: boolean;
   onTap: () => void;
 }
 
 /** Compact unit marker used on the field and the bench. Cost = colour rule under the nameplate; stars = gold stars. */
-function UnitTokenImpl({ inst, fit, label, selected, dimmed, hint, onTap }: Props) {
+function UnitTokenImpl({ inst, fit, label, selected, dimmed, hint, compact, onTap }: Props) {
   const p = getPlayer(inst.playerId);
   const warn = fit === "none" || fit === "sub";
+  const onPointerDown = useDragSource(inst.instanceId);
+  const lifted = useDrag((s) => s.id === inst.instanceId);
+  if (compact) {
+    return (
+      <button onClick={onTap} onPointerDown={onPointerDown} data-testid={`unit-${inst.instanceId}`} aria-label={`${p.name} ${inst.stars}성 ${p.cost}코스트`}
+        style={{ touchAction: "none" }}
+        className={`no-select relative flex h-full w-full flex-col items-center justify-center rounded-[7px] transition-opacity ${lifted ? "opacity-30" : ""} ${selected ? "bg-accent/15 shadow-[inset_0_0_0_1.5px_#e8323f]" : "bg-white/[0.04] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.08)]"}`}>
+        <Uniform teamId={p.teamId} cost={p.cost} className="h-[30px] w-[34px] object-contain drop-shadow-[0_2px_3px_rgba(0,0,0,0.5)]" />
+        {inst.stars > 1 && <StarRow stars={inst.stars} size={7} className="absolute left-1/2 top-[1px] -translate-x-1/2" />}
+        <span className="absolute inset-x-1.5 bottom-[3px] h-[2px] rounded-full" style={{ background: COST_COLOR[p.cost] }} />
+      </button>
+    );
+  }
   return (
     <button
       onClick={onTap}
+      onPointerDown={onPointerDown}
+      style={{ touchAction: "none" }}
       data-testid={`unit-${inst.instanceId}`}
       aria-label={`${p.name} ${inst.stars}성 ${p.cost}코스트${warn ? " 포지션 부적합" : ""}`}
-      className={`no-select group relative flex w-[58px] flex-col items-center transition-[transform,opacity] duration-150 ${selected ? "-translate-y-1" : ""} ${dimmed ? "opacity-35" : ""}`}
+      className={`no-select group relative flex w-[54px] flex-col items-center transition-[transform,opacity] duration-150 ${selected ? "-translate-y-1" : ""} ${dimmed || lifted ? "opacity-35" : ""}`}
     >
-      <div className={`relative h-[38px] w-[46px] ${selected ? "drop-shadow-[0_0_8px_rgba(232,50,63,0.9)]" : "drop-shadow-[0_3px_4px_rgba(0,0,0,0.55)]"}`}>
+      <div className={`relative h-[34px] w-[42px] ${selected ? "drop-shadow-[0_0_8px_rgba(232,50,63,0.9)]" : "drop-shadow-[0_3px_4px_rgba(0,0,0,0.55)]"}`}>
         <Uniform teamId={p.teamId} cost={p.cost} className="h-full w-full object-contain" />
         {inst.stars > 1 && <StarRow stars={inst.stars} size={9} className="absolute -top-1 left-1/2 -translate-x-1/2" />}
         {warn && (

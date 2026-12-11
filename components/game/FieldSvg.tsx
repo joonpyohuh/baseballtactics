@@ -1,7 +1,7 @@
 import { BASES, FENCE_R, HOME, VIEW_H, VIEW_W } from "@/lib/client/field";
 
 /** Night stadium field. `stadium` adds stands + lights for the battle screen. */
-export function FieldSvg({ stadium = false, className = "" }: { stadium?: boolean; className?: string }) {
+export function FieldSvg({ stadium = false, stretch = false, className = "" }: { stadium?: boolean; stretch?: boolean; className?: string }) {
   const L = { x: HOME.x - FENCE_R * Math.SQRT1_2, y: HOME.y - FENCE_R * Math.SQRT1_2 };
   const R = { x: HOME.x + FENCE_R * Math.SQRT1_2, y: HOME.y - FENCE_R * Math.SQRT1_2 };
   const infR = 29;
@@ -9,7 +9,7 @@ export function FieldSvg({ stadium = false, className = "" }: { stadium?: boolea
   const iR = { x: HOME.x + infR * Math.SQRT1_2, y: HOME.y - infR * Math.SQRT1_2 };
   const b = BASES;
   return (
-    <svg viewBox={`0 0 ${VIEW_W} ${VIEW_H}`} className={className} aria-hidden preserveAspectRatio="xMidYMid meet">
+    <svg viewBox={`0 0 ${VIEW_W} ${VIEW_H}`} className={className} aria-hidden preserveAspectRatio={stretch ? "none" : "xMidYMid meet"}>
       <defs>
         <pattern id="mow" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform={`rotate(45 ${HOME.x} ${HOME.y})`}>
           <rect width="7" height="7" fill="#0f3d28" />

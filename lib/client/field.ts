@@ -28,7 +28,7 @@ export const BASE_LIST = [BASES.first, BASES.second, BASES.third];
 export const TOKEN_POS: Record<Slot, { x: number; y: number }> = {
   CF: { x: 50, y: 11 }, LF: { x: 17, y: 24 }, RF: { x: 83, y: 24 },
   SS: { x: 34, y: 38 }, "2B": { x: 66, y: 38 }, "3B": { x: 17, y: 55 }, "1B": { x: 83, y: 55 },
-  P: { x: 50, y: 60 }, C: { x: 50, y: 79 }, DH: { x: 85, y: 79 },
+  P: { x: 50, y: 60 }, C: { x: 50, y: 79 }, DH: { x: 16, y: 79 },
 };
 
 /** Fielder dots for the battle screen (SVG units). */

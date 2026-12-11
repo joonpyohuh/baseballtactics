@@ -1,22 +1,24 @@
 "use client";
-import { GameHeader } from "./GameHeader";
-import { ChemStrip } from "./ChemStrip";
+import { useGame } from "@/store/gameStore";
+import { GameShell } from "./layout/GameShell";
+import { RoundBar } from "./layout/RoundBar";
+import { ChemRail } from "./layout/ChemRail";
 import { LineupField } from "./LineupField";
 import { BenchRow } from "./BenchRow";
 import { ShopPanel } from "./ShopPanel";
-import { ActionBar } from "./ActionBar";
+import { DragLayer } from "./drag";
 
 export function PrepScreen() {
+  const game = useGame((s) => s.game)!;
   return (
     <>
-      <GameHeader />
-      <main className="scroll-y relative min-h-0 flex-1 pb-2">
-        <ChemStrip />
-        <LineupField />
-        <BenchRow />
-        <ShopPanel />
-      </main>
-      <ActionBar />
+      <GameShell
+        top={<RoundBar />}
+        rail={<ChemRail units={game.units} field={game.field} />}
+        board={<LineupField />}
+        bottom={<><BenchRow /><ShopPanel /></>}
+      />
+      <DragLayer />
     </>
   );
 }

@@ -7,7 +7,9 @@ import { useGame } from "@/store/gameStore";
 import { calloutSrc, type CalloutId } from "@/lib/client/assets";
 import { BASES, BASE_LIST, FIELDER_POS, HOME, fieldPoint, pct } from "@/lib/client/field";
 import { sfx, haptic } from "@/lib/client/audio";
-import { FieldSvg } from "./FieldSvg";
+import { GameShell } from "./layout/GameShell";
+import { BoardFrame, BOARD_ASPECT } from "./layout/BoardFrame";
+import { ChemRail } from "./layout/ChemRail";
 import { PixelFx } from "./PixelFx";
 import type { FxId } from "@/lib/client/pixelfx";
 import { Uniform } from "./PlayerCard";
@@ -112,7 +114,7 @@ export function BattleScreen() {
       if (burstId) {
         const land = fieldPoint(last.trajectory.x, Math.min(last.trajectory.y, 100));
         const at = last.result === "HR" ? 0.28 : 0.66;
-        timers.push(setTimeout(() => setBursts((b) => [...b, { key: id, id: burstId, x: land.x, y: last.result === "HR" ? 24 : land.y }]), d * at));
+        timers.push(setTimeout(() => setBursts((b) => (b.some((x) => x.key === id) ? b : [...b, { key: id, id: burstId, x: land.x, y: last.result === "HR" ? 24 : land.y }])), d * at));
       }
       if (last.result === "HR") { sfx.homerun(); haptic(35); }
       else if (last.result === "K") sfx.strikeout();
@@ -185,164 +187,147 @@ export function BattleScreen() {
   const offColor = battingHome ? "#e8323f" : oppColor;
   const myName = "MY TEAM";
 
-  return (
-    <div className="relative flex min-h-0 flex-1 flex-col" data-testid="battle">
-      {/* scoreboard */}
-      <div className="px-3" style={{ paddingTop: "calc(var(--safe-top) + 8px)" }}>
-        <div className="flex items-stretch overflow-hidden rounded-[12px] bg-[#0b1324] shadow-[0_0_0_1px_rgba(120,160,255,0.18)]">
-          <div className={`flex flex-1 items-center gap-2 px-3 py-2 ${!battingHome ? "bg-white/[0.04]" : ""}`}>
-            <span className="h-6 w-1 rounded-full" style={{ background: oppColor }} />
-            <div className="min-w-0 leading-tight">
-              <div className="label text-[9px] text-muted">Away</div>
-              <div className="truncate text-[12.5px] font-bold tracking-[-0.03em]">{game.opponent.name}</div>
-            </div>
-            <span className="num ml-auto text-[30px] leading-none" data-testid="away-score">{view.away}</span>
-          </div>
-          <div className="flex w-[70px] flex-col items-center justify-center border-x border-line bg-black/20">
-            <span className="num text-[18px] leading-none">{view.inning}<span className="text-[13px]">회</span>{view.half === "TOP" ? "초" : "말"}</span>
-            <span className="mt-1 flex gap-1" aria-label={`${view.outs}아웃`}>
-              {[0, 1, 2].map((o) => <span key={o} className={`h-[7px] w-[7px] rounded-full ${o < view.outs ? "bg-accent" : "bg-white/15"}`} />)}
-            </span>
-          </div>
-          <div className={`flex flex-1 items-center gap-2 px-3 py-2 ${battingHome ? "bg-white/[0.04]" : ""}`}>
-            <span className="num text-[30px] leading-none" data-testid="home-score">{view.home}</span>
-            <div className="ml-auto min-w-0 text-right leading-tight">
-              <div className="label text-[9px] text-muted">Home</div>
-              <div className="truncate text-[12.5px] font-bold tracking-[-0.03em]">{myName}</div>
-            </div>
-            <span className="h-6 w-1 rounded-full bg-accent" />
-          </div>
-        </div>
-        <div className="mt-1.5 flex items-center justify-between px-1 text-[11px] text-muted">
-          <span className="num">STAGE {stageOf(game.matchIndex)}-{roundOf(game.matchIndex)}</span>
-          <span className="flex gap-2">
-            {match.result.linescore.away.map((_, i) => (
-              <span key={i} className="num text-dim">{i + 1}회 <span className="text-fg/70">{events.slice(0, idx).some((e) => e.t === "HALF_END" && e.inning === i + 1 && e.half === "TOP") ? match.result.linescore.away[i] : "-"}:{events.slice(0, idx).some((e) => e.t === "HALF_END" && e.inning === i + 1 && e.half === "BOTTOM") ? match.result.linescore.home[i] ?? "X" : "-"}</span></span>
-            ))}
-          </span>
-          <span className="num">투구 {pitchCount}</span>
-        </div>
-      </div>
+  const halfDone = (inning: number, half: "TOP" | "BOTTOM") => events.slice(0, idx).some((e) => e.t === "HALF_END" && e.inning === inning && e.half === half);
 
-      {/* field */}
-      <div className="relative mx-auto mt-1 w-full flex-1 overflow-hidden" style={{ minHeight: 0 }}>
-        <div className="absolute bottom-0 left-1/2 aspect-[10/9] -translate-x-1/2" style={{ width: "min(118%, calc((100dvh - 300px) * 10 / 9))", WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 14%)", maskImage: "linear-gradient(to bottom, transparent 0%, #000 14%)" }}>
-          <FieldSvg stadium className="absolute inset-0 h-full w-full" />
-          <svg viewBox="0 0 100 90" className="absolute inset-0 h-full w-full overflow-visible" aria-hidden>
-            {/* defenders */}
-            {Object.entries(FIELDER_POS).map(([slot, p]) => (
-              <circle key={slot} cx={p.x} cy={p.y} r="1.5" fill={defColor} stroke="#fff" strokeWidth="0.35" opacity="0.9" />
-            ))}
-            {/* ball */}
-            {path && paLast && (
-              <g key={paLast.id}>
-                <circle r="0.9" fill="#fff" opacity="0">
-                  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.9;1" dur={`${(dur * 0.3) / 1000}s`} fill="freeze" />
-                  <animateMotion path={path.pitch} dur={`${(dur * 0.28) / 1000}s`} fill="freeze" />
+  const top = (
+    <div className="flex h-11 items-stretch border-b border-line bg-[#0b1324]/95 backdrop-blur" data-testid="scoreboard">
+      <div className={`flex min-w-0 flex-1 items-center gap-2 px-2.5 ${!battingHome ? "bg-white/[0.05]" : ""}`}>
+        <span className="h-5 w-1 shrink-0 rounded-full" style={{ background: oppColor }} />
+        <span className="truncate text-[12px] font-bold tracking-[-0.03em]">{game.opponent.name}</span>
+        <span className="num ml-auto text-[24px] leading-none" data-testid="away-score">{view.away}</span>
+      </div>
+      <div className="flex w-[64px] shrink-0 flex-col items-center justify-center border-x border-line bg-black/25">
+        <span className="num text-[15px] leading-none">{view.inning}<span className="text-[11px]">회</span>{view.half === "TOP" ? "초" : "말"}</span>
+        <span className="mt-1 flex gap-1" aria-label={`${view.outs}아웃`}>
+          {[0, 1, 2].map((o) => <span key={o} className={`h-[6px] w-[6px] rounded-full ${o < view.outs ? "bg-accent" : "bg-white/15"}`} />)}
+        </span>
+      </div>
+      <div className={`flex min-w-0 flex-1 items-center gap-2 px-2.5 ${battingHome ? "bg-white/[0.05]" : ""}`}>
+        <span className="num text-[24px] leading-none" data-testid="home-score">{view.home}</span>
+        <span className="ml-auto truncate text-[12px] font-bold tracking-[-0.03em]">{myName}</span>
+        <span className="h-5 w-1 shrink-0 rounded-full bg-accent" />
+      </div>
+    </div>
+  );
+
+  const board = (
+    <BoardFrame>
+      <svg viewBox="0 0 100 90" preserveAspectRatio="none" className="absolute inset-0 h-full w-full overflow-visible" aria-hidden>
+        {Object.entries(FIELDER_POS).map(([slot, p]) => (
+          <ellipse key={slot} cx={p.x} cy={p.y} rx="1.6" ry={(1.6 * 0.9) / BOARD_ASPECT} fill={defColor} stroke="#fff" strokeWidth="0.35" opacity="0.92" />
+        ))}
+        {path && paLast && (
+          <g key={paLast.id}>
+            <circle r="0.9" fill="#fff" opacity="0">
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.9;1" dur={`${(dur * 0.3) / 1000}s`} fill="freeze" />
+              <animateMotion path={path.pitch} dur={`${(dur * 0.28) / 1000}s`} fill="freeze" />
+            </circle>
+            {path.hit && (
+              <>
+                <path d={path.hit} fill="none" stroke="#fff" strokeOpacity="0.35" strokeWidth="0.4" strokeDasharray="1 1.2" pathLength={1} vectorEffect="non-scaling-stroke">
+                  <animate attributeName="stroke-dashoffset" from="1" to="0" begin={`${(dur * 0.28) / 1000}s`} dur={`${(dur * (path.homer ? 0.55 : 0.4)) / 1000}s`} fill="freeze" />
+                </path>
+                <circle r="1" fill="#fff" opacity="0" style={{ filter: path.homer ? "drop-shadow(0 0 2px #ffd75a)" : undefined }}>
+                  <set attributeName="opacity" to="1" begin={`${(dur * 0.28) / 1000}s`} />
+                  <animateMotion path={path.hit} begin={`${(dur * 0.28) / 1000}s`} dur={`${(dur * (path.homer ? 0.55 : 0.4)) / 1000}s`} fill="freeze" />
+                  {path.arc && <animate attributeName="r" values={path.homer ? "1;2.2;1.2" : "1;1.7;1"} begin={`${(dur * 0.28) / 1000}s`} dur={`${(dur * (path.homer ? 0.55 : 0.4)) / 1000}s`} fill="freeze" />}
                 </circle>
-                {path.hit && (
-                  <>
-                    <path d={path.hit} fill="none" stroke="#fff" strokeOpacity="0.35" strokeWidth="0.4" strokeDasharray="1 1.2" pathLength={1}>
-                      <animate attributeName="stroke-dashoffset" from="1" to="0" begin={`${(dur * 0.28) / 1000}s`} dur={`${(dur * (path.homer ? 0.55 : 0.4)) / 1000}s`} fill="freeze" />
-                    </path>
-                    <circle r="1" fill="#fff" opacity="0" style={{ filter: path.homer ? "drop-shadow(0 0 2px #ffd75a)" : undefined }}>
-                      <set attributeName="opacity" to="1" begin={`${(dur * 0.28) / 1000}s`} />
-                      <animateMotion path={path.hit} begin={`${(dur * 0.28) / 1000}s`} dur={`${(dur * (path.homer ? 0.55 : 0.4)) / 1000}s`} fill="freeze" />
-                      {path.arc && <animate attributeName="r" values={path.homer ? "1;3;1.6" : "1;2;1"} begin={`${(dur * 0.28) / 1000}s`} dur={`${(dur * (path.homer ? 0.55 : 0.4)) / 1000}s`} fill="freeze" />}
-                    </circle>
-                  </>
-                )}
-              </g>
+              </>
             )}
-          </svg>
-          {/* runners */}
-          {runners.map((r) => {
-            const u = units.get(r.id);
-            const num = u ? getPlayer(u.playerId).number : "";
-            return (
-              <div key={r.id} className="absolute grid h-[18px] w-[18px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/90 text-[9px] font-bold shadow-[0_2px_6px_rgba(0,0,0,0.6)]"
-                style={{ ...pct(r.pos), background: offColor, color: offColor === "#f2f4f8" || offColor === "#F5C518" || offColor === "#9ADCF2" || offColor === "#A9B4C6" ? "#0b1220" : "#fff", opacity: r.fade ? 0 : 1, transition: `left ${dur * 0.4}ms ease-in-out, top ${dur * 0.4}ms ease-in-out, opacity 300ms ${dur * 0.35}ms` }}>
-                <span className="num leading-none">{num}</span>
-              </div>
-            );
-          })}
-          {bursts.map((b) => {
-            const big = b.id === "homerun-firework";
-            const w = big ? 72 : 30; // SVG units
-            const h = big ? w * (248 / 240) : w * (108 / 112);
-            const ox = big ? 120 / 240 : 56 / 112;
-            const oy = big ? 100 / 248 : 94 / 108;
-            const cx = big ? Math.max(30, Math.min(70, b.x)) : b.x;
-            return (
-              <PixelFx key={b.key} id={b.id} onDone={() => setBursts((all) => all.filter((x) => x.key !== b.key))}
-                className="pointer-events-none absolute"
-                style={{ left: `${cx - w * ox}%`, top: `${((b.y - h * oy) / 90) * 100}%`, width: `${w}%`, height: `${(h / 90) * 100}%` }} />
-            );
-          })}
-          {/* callouts */}
-          {callout && (
-            <div key={callout.id} className="pointer-events-none absolute inset-x-0 top-[30%] flex justify-center">
-              {callout.img ? (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={calloutSrc(callout.img)} alt="" className={`anim-callout ${callout.img === "homerun" ? "h-[34%] min-h-[120px]" : "h-[22%] min-h-[64px]"} w-auto max-w-[70%] object-contain`} />
-              ) : (
-                <span className="anim-callout num text-[56px] text-gold drop-shadow-[0_4px_0_#5a3a00]" style={{ WebkitTextStroke: "1.5px #3b2400" }}>{callout.text}</span>
-              )}
-            </div>
-          )}
-          {callout?.img === "homerun" && !settings.reducedMotion && <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(255,215,90,0.35),transparent_60%)]" style={{ animation: "flash 0.9s ease-out both" }} />}
-          {chemChip && (
-            <div key={chemChip.id} className="anim-rise pointer-events-none absolute left-2 top-2 flex items-center gap-1.5 rounded-full bg-black/60 py-1 pl-2 pr-3 backdrop-blur-sm" style={{ boxShadow: `inset 0 0 0 1px ${chemChip.color}` }}>
-              <span className="label text-[8px]" style={{ color: chemChip.color }}>Chem</span>
-              <span className="text-[11.5px] font-bold">{chemChip.label}</span>
-            </div>
-          )}
-          {last?.t === "HALF_START" && (
-            <div key={last.id} className="anim-pop pointer-events-none absolute inset-x-0 top-[40%] text-center">
-              <div className="num text-[34px] leading-none">{last.inning}회{last.half === "TOP" ? "초" : "말"}</div>
-              <div className="mt-1 text-[12px] text-muted">{last.half === "TOP" ? game.opponent.name : myName} 공격</div>
-            </div>
+          </g>
+        )}
+      </svg>
+      {runners.map((r) => {
+        const u = units.get(r.id);
+        const num = u ? getPlayer(u.playerId).number : "";
+        return (
+          <div key={r.id} className="absolute grid h-[18px] w-[18px] -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/90 text-[9px] font-bold shadow-[0_2px_6px_rgba(0,0,0,0.6)]"
+            style={{ ...pct(r.pos), background: offColor, color: offColor === "#f2f4f8" || offColor === "#F5C518" || offColor === "#9ADCF2" || offColor === "#A9B4C6" ? "#0b1220" : "#fff", opacity: r.fade ? 0 : 1, transition: `left ${dur * 0.4}ms ease-in-out, top ${dur * 0.4}ms ease-in-out, opacity 300ms ${dur * 0.35}ms` }}>
+            <span className="num leading-none">{num}</span>
+          </div>
+        );
+      })}
+      {bursts.map((b) => {
+        // keep pixel effects at their native aspect on the stretched board
+        const big = b.id === "homerun-firework";
+        const wPct = big ? 76 : 32;
+        const ratio = big ? 248 / 240 : 108 / 112;
+        const hPct = (wPct * ratio) / BOARD_ASPECT;
+        const ox = big ? 120 / 240 : 56 / 112;
+        const oy = big ? 100 / 248 : 94 / 108;
+        const cx = big ? Math.max(30, Math.min(70, b.x)) : b.x;
+        return (
+          <PixelFx key={b.key} id={b.id} onDone={() => setBursts((all) => all.filter((x) => x.key !== b.key))}
+            className="pointer-events-none absolute"
+            style={{ left: `${cx - wPct * ox}%`, top: `${(b.y / 90) * 100 - hPct * oy}%`, width: `${wPct}%`, height: `${hPct}%` }} />
+        );
+      })}
+      {callout && (
+        <div key={callout.id} className="pointer-events-none absolute inset-x-0 top-[28%] flex justify-center">
+          {callout.img ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={calloutSrc(callout.img)} alt="" className={`anim-callout ${callout.img === "homerun" ? "h-[26%] min-h-[110px]" : "h-[16%] min-h-[60px]"} w-auto max-w-[78%] object-contain`} />
+          ) : (
+            <span className="anim-callout num text-[52px] text-gold drop-shadow-[0_4px_0_#5a3a00]" style={{ WebkitTextStroke: "1.5px #3b2400" }}>{callout.text}</span>
           )}
         </div>
+      )}
+      {callout?.img === "homerun" && !settings.reducedMotion && <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,rgba(255,215,90,0.32),transparent_60%)]" style={{ animation: "flash 0.9s ease-out both" }} />}
+      {chemChip && (
+        <div key={chemChip.id} className="anim-rise pointer-events-none absolute left-1 top-2 flex items-center gap-1.5 rounded-full bg-black/60 py-1 pl-2 pr-3 backdrop-blur-sm" style={{ boxShadow: `inset 0 0 0 1px ${chemChip.color}` }}>
+          <span className="label text-[8px]" style={{ color: chemChip.color }}>Chem</span>
+          <span className="text-[11.5px] font-bold">{chemChip.label}</span>
+        </div>
+      )}
+      {last?.t === "HALF_START" && (
+        <div key={last.id} className="anim-pop pointer-events-none absolute inset-x-0 top-[38%] text-center">
+          <div className="num text-[34px] leading-none">{last.inning}회{last.half === "TOP" ? "초" : "말"}</div>
+          <div className="mt-1 text-[12px] text-muted">{last.half === "TOP" ? game.opponent.name : myName} 공격</div>
+        </div>
+      )}
+      <div className="pointer-events-none absolute right-1 top-2 flex items-center gap-2 rounded-full bg-black/55 px-2.5 py-1 text-[10.5px] text-muted backdrop-blur-sm">
+        {[1, 2, 3].map((i) => (
+          <span key={i} className="num">{i}회 <span className="text-fg/80">{halfDone(i, "TOP") ? match.result.linescore.away[i - 1] : "-"}:{halfDone(i, "BOTTOM") ? match.result.linescore.home[i - 1] ?? "X" : "-"}</span></span>
+        ))}
+        <span className="num">· {pitchCount}구</span>
       </div>
+    </BoardFrame>
+  );
 
-      {/* batter banner + log */}
-      <div className="px-3">
-        {bannerEvent && (() => {
-          const u = units.get(bannerEvent.batter)!;
-          const p = getPlayer(u.playerId);
-          const homeBat = bannerEvent.half === "BOTTOM";
-          const order = (homeBat ? game.order : game.opponent.order).indexOf(bannerEvent.batter) + 1;
-          const slot = Object.entries(homeBat ? game.field : game.opponent.field).find(([, v]) => v === bannerEvent.batter)?.[0];
-          return (
-            <div className="flex items-center gap-3 rounded-[12px] bg-panel-2/90 py-2 pl-2 pr-3 hairline">
-              <Uniform teamId={p.teamId} cost={p.cost} className="h-11 w-12 object-contain" />
-              <div className="min-w-0 flex-1">
-                <div className="flex items-center gap-1.5 text-[11px] text-muted">
-                  <span>{order}번 타자</span>
-                  <span className="num rounded-[4px] bg-gold px-1 text-[11px] leading-[15px] text-ink">{slot}</span>
-                  <span className="truncate">{homeBat ? myName : game.opponent.name}</span>
-                </div>
-                <div className="truncate text-[17px] font-bold tracking-[-0.03em]">{p.name}</div>
+  const bottom = (
+    <div className="border-t border-line bg-[#080d19]/95 px-2 pt-1.5 backdrop-blur">
+      {bannerEvent && (() => {
+        const u = units.get(bannerEvent.batter)!;
+        const p = getPlayer(u.playerId);
+        const homeBat = bannerEvent.half === "BOTTOM";
+        const order = (homeBat ? game.order : game.opponent.order).indexOf(bannerEvent.batter) + 1;
+        const slot = Object.entries(homeBat ? game.field : game.opponent.field).find(([, v]) => v === bannerEvent.batter)?.[0];
+        return (
+          <div className="flex items-center gap-2.5 rounded-[10px] bg-panel-2/90 py-1.5 pl-1.5 pr-3 hairline">
+            <Uniform teamId={p.teamId} cost={p.cost} className="h-10 w-11 object-contain" />
+            <div className="min-w-0 flex-1">
+              <div className="flex items-center gap-1.5 text-[11px] text-muted">
+                <span>{order}번 타자</span>
+                <span className="num rounded-[4px] bg-gold px-1 text-[11px] leading-[15px] text-ink">{slot}</span>
+                <span className="truncate">{homeBat ? myName : game.opponent.name}</span>
               </div>
-              <div className="text-right">
-                <div className="label-ko text-[9px] text-muted">오늘</div>
-                <div className="num text-[18px]">{batterLine?.h ?? 0}/{batterLine?.ab ?? 0}</div>
-              </div>
+              <div className="truncate text-[16px] font-bold tracking-[-0.03em]">{p.name}</div>
             </div>
-          );
-        })()}
-        <ol className="mt-1.5 h-[54px] space-y-0.5 overflow-hidden text-[12px]" aria-live="polite" data-testid="battle-log">
-          {events.slice(Math.max(0, idx - 3), idx).reverse().map((e, i) => (
-            <li key={e.id} className={`truncate ${i === 0 ? "text-fg" : "text-dim"}`}>
-              {e.t === "PA" && e.runsScored > 0 && <span className="mr-1 text-gold">●</span>}{e.description}
-            </li>
-          ))}
-        </ol>
-      </div>
-
-      {/* controls */}
-      <div className="flex items-center gap-2 border-t border-line px-3 pt-2" style={{ paddingBottom: "calc(var(--safe-bottom) + 8px)" }}>
+            <div className="text-right">
+              <div className="label-ko text-[9px] text-muted">오늘</div>
+              <div className="num text-[17px]">{batterLine?.h ?? 0}/{batterLine?.ab ?? 0}</div>
+            </div>
+          </div>
+        );
+      })()}
+      <ol className="mt-1 h-[50px] space-y-0.5 overflow-hidden px-1 text-[12px]" aria-live="polite" data-testid="battle-log">
+        {events.slice(Math.max(0, idx - 3), idx).reverse().map((e, i) => (
+          <li key={e.id} className={`truncate ${i === 0 ? "text-fg" : "text-dim"}`}>
+            {e.t === "PA" && e.runsScored > 0 && <span className="mr-1 text-gold">●</span>}{e.description}
+          </li>
+        ))}
+      </ol>
+      <div className="flex items-center gap-1.5 pb-1.5 pt-1">
         <button onClick={() => setPaused(!paused)} aria-label={paused ? "재생" : "일시정지"} className="grid h-11 w-11 place-items-center rounded-[10px] bg-panel-2 hairline">
           {paused ? <Play size={17} className="fill-current" /> : <Pause size={17} />}
         </button>
@@ -356,7 +341,12 @@ export function BattleScreen() {
           <FastForward size={16} /> 스킵
         </button>
       </div>
+    </div>
+  );
 
+  return (
+    <div className="anim-fade relative flex min-h-0 flex-1 flex-col" data-testid="battle">
+      <GameShell top={top} rail={<ChemRail units={game.units} field={game.field} />} board={board} bottom={bottom} />
       {ending && (
         <div className="anim-fade absolute inset-0 z-30 grid place-items-center bg-black/55 backdrop-blur-[2px]">
           <div className="anim-pop text-center">
@@ -368,27 +358,6 @@ export function BattleScreen() {
           </div>
         </div>
       )}
-      <ChemLegend chem={match.result.chemActive.home} />
-    </div>
-  );
-}
-
-/** quiet list of my active chemistry during the match (top-right) */
-function ChemLegend({ chem }: { chem: string[] }) {
-  if (!chem.length) return null;
-  return (
-    <div className="pointer-events-none absolute right-3 top-[calc(var(--safe-top)+96px)] flex flex-col items-end gap-1">
-      {chem.slice(0, 4).map((c) => {
-        const [team, n] = c.split(":") as [TeamId, string];
-        const t = getTeam(team);
-        const tier = getChemistry(team).tiers.filter((x) => Number(n) >= x.count).length;
-        return (
-          <span key={c} className="flex items-center gap-1 rounded-full bg-black/50 py-0.5 pl-1.5 pr-2 text-[10.5px] font-semibold backdrop-blur-sm">
-            <span className="h-2 w-2 rounded-full" style={{ background: t.primary }} />{t.chemName}<span className="num text-muted">{n}</span>
-            <span className="sr-only">{tier}단계</span>
-          </span>
-        );
-      })}
     </div>
   );
 }
